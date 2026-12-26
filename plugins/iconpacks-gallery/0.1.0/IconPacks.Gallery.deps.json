@@ -9,7 +9,7 @@
       "IconPacks.Gallery/1.0.0": {
         "dependencies": {
           "IconPacks.Gallery.Localization": "1.0.0",
-          "IconPacks.Tags": "1.0.9856.12-build",
+          "IconPacks.Tags": "1.0.9856.16-build",
           "SkiaSharp": "3.119.4",
           "Svg.Skia": "5.1.1"
         },
@@ -201,27 +201,27 @@
           "SkiaSharp": "3.119.4"
         }
       },
-      "IconPacks.Feather/1.0.9856.12-build": {
+      "IconPacks.Feather/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Feather.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.Fluent/1.0.9856.12-build": {
+      "IconPacks.Fluent/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Fluent.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.FontAwesome/1.0.9856.12-build": {
+      "IconPacks.FontAwesome/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.FontAwesome.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
@@ -233,79 +233,79 @@
           }
         }
       },
-      "IconPacks.Hero/1.0.9856.12-build": {
+      "IconPacks.Hero/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Hero.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.Ionic/1.0.9856.12-build": {
+      "IconPacks.Ionic/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Ionic.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.Lucide/1.0.9856.12-build": {
+      "IconPacks.Lucide/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Lucide.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.Material/1.0.9856.12-build": {
+      "IconPacks.Material/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Material.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.MaterialCommunity/1.0.9856.12-build": {
+      "IconPacks.MaterialCommunity/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.MaterialCommunity.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.Remix/1.0.9856.12-build": {
+      "IconPacks.Remix/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Remix.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.Tabler/1.0.9856.12-build": {
+      "IconPacks.Tabler/1.0.9856.16-build": {
         "runtime": {
           "IconPacks.Tabler.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       },
-      "IconPacks.Tags/1.0.9856.12-build": {
+      "IconPacks.Tags/1.0.9856.16-build": {
         "dependencies": {
-          "IconPacks.Feather": "1.0.9856.12-build",
-          "IconPacks.Fluent": "1.0.9856.12-build",
-          "IconPacks.FontAwesome": "1.0.9856.12-build",
-          "IconPacks.Hero": "1.0.9856.12-build",
-          "IconPacks.Ionic": "1.0.9856.12-build",
-          "IconPacks.Lucide": "1.0.9856.12-build",
-          "IconPacks.Material": "1.0.9856.12-build",
-          "IconPacks.MaterialCommunity": "1.0.9856.12-build",
-          "IconPacks.Remix": "1.0.9856.12-build",
-          "IconPacks.Tabler": "1.0.9856.12-build"
+          "IconPacks.Feather": "1.0.9856.16-build",
+          "IconPacks.Fluent": "1.0.9856.16-build",
+          "IconPacks.FontAwesome": "1.0.9856.16-build",
+          "IconPacks.Hero": "1.0.9856.16-build",
+          "IconPacks.Ionic": "1.0.9856.16-build",
+          "IconPacks.Lucide": "1.0.9856.16-build",
+          "IconPacks.Material": "1.0.9856.16-build",
+          "IconPacks.MaterialCommunity": "1.0.9856.16-build",
+          "IconPacks.Remix": "1.0.9856.16-build",
+          "IconPacks.Tabler": "1.0.9856.16-build"
         },
         "runtime": {
           "IconPacks.Tags.dll": {
-            "assemblyVersion": "1.0.9856.12",
-            "fileVersion": "1.0.9856.12"
+            "assemblyVersion": "1.0.9856.16",
+            "fileVersion": "1.0.9856.16"
           }
         }
       }
@@ -366,17 +366,17 @@
       "path": "svg.skia/5.1.1",
       "hashPath": "svg.skia.5.1.1.nupkg.sha512"
     },
-    "IconPacks.Feather/1.0.9856.12-build": {
+    "IconPacks.Feather/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Fluent/1.0.9856.12-build": {
+    "IconPacks.Fluent/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.FontAwesome/1.0.9856.12-build": {
+    "IconPacks.FontAwesome/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -386,42 +386,42 @@
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Hero/1.0.9856.12-build": {
+    "IconPacks.Hero/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Ionic/1.0.9856.12-build": {
+    "IconPacks.Ionic/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Lucide/1.0.9856.12-build": {
+    "IconPacks.Lucide/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Material/1.0.9856.12-build": {
+    "IconPacks.Material/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.MaterialCommunity/1.0.9856.12-build": {
+    "IconPacks.MaterialCommunity/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Remix/1.0.9856.12-build": {
+    "IconPacks.Remix/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Tabler/1.0.9856.12-build": {
+    "IconPacks.Tabler/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "IconPacks.Tags/1.0.9856.12-build": {
+    "IconPacks.Tags/1.0.9856.16-build": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

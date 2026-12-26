@@ -48,9 +48,9 @@
           "sha256": "5abc0a95ddfa29e26b7fc1d64f3c036e8718e82920ca0ef544b4827d53201829"
         }
       ],
-      "filesSha256": "97c140789d9fe48816b62fadb4e122b4f0973077545df04bc39a14af10536fab",
+      "filesSha256": "75eeaefe8f93dd224c47a7470299585c1afd39ab06d52c6adff9e22983db8ff7",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release"
+      "changelog": ""
     }
   ]
 }

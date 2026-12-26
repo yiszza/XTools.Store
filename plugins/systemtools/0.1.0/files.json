@@ -246,7 +246,7 @@
     {
       "path": "SystemTools.dll",
       "size": 56832,
-      "sha256": "7a2b6f92a277ca34255f302b858ed1c6c838b9e8f443d611ec6372eae506b780"
+      "sha256": "a67aaefd28ee5d86b0cdbb084ec842bc1e9b691a9b4b00b4d8b537a98416b0a0"
     },
     {
       "path": "SystemTools.Localization.dll",

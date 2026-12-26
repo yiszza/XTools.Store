@@ -11,72 +11,72 @@
     {
       "path": "IconPacks.Feather.dll",
       "size": 695808,
-      "sha256": "6f167057ef71f6d661f58051147e4360dc63bad634f115c0fa1df0804f53b363"
+      "sha256": "a98575190f9f5b1f6c6321ef4bd30468eae25bed90a2752f0a71b5ee5a24644e"
     },
     {
       "path": "IconPacks.Fluent.dll",
       "size": 15195136,
-      "sha256": "1d3f1895b553d2af43283e6e2b2d7920970d21aa63905d908eb91cb87f61a421"
+      "sha256": "cbb51315294d426f68190aafa5f2fc2c42da0c1e35986d641e55f035d8c50b23"
     },
     {
       "path": "IconPacks.FontAwesome.dll",
       "size": 9365504,
-      "sha256": "74e2c2faad7106984b6dad169d6e84a955db6f773aab1958b367ab50b464dcdb"
+      "sha256": "207267afb78276fe464a66f1de1a8303bf0555fb32f8e4c10389793172855c38"
     },
     {
       "path": "IconPacks.Gallery.deps.json",
       "size": 15405,
-      "sha256": "46b9c70e74f777bd0d398cad68509351266cad6f39465a281604b841354d18b3"
+      "sha256": "04cc2e569f4fcc7aaf6a063599cfb09ce031c81724de92ec2c7f271e5ec56928"
     },
     {
       "path": "IconPacks.Gallery.dll",
-      "size": 164352,
-      "sha256": "e5a16f2252abb4ce425f64a80b2b4f5fbde3ee4830075d17480fc212c47330b5"
+      "size": 147456,
+      "sha256": "51c4aedff08a6d18400681f9b99b4d2453a2c285019313d5bb6697192f61a62b"
     },
     {
       "path": "IconPacks.Gallery.Localization.dll",
-      "size": 25088,
-      "sha256": "7460ddbd24172e57748d67605222eaf206f341d32751a5eb7ba579230c03ac0c"
+      "size": 23552,
+      "sha256": "b76f0f1728fadb995359306f56eea9ae984b3278e1fb4772e737d69da9ee6412"
     },
     {
       "path": "IconPacks.Hero.dll",
       "size": 1553408,
-      "sha256": "b055ac069c53cddb18b0da96c75698bd30e408692ac149471806ece709c5bd34"
+      "sha256": "d93c88d3bbe8cb37c9f4f549bd3690d01256ae67f55973430ce41be1c541d1cf"
     },
     {
       "path": "IconPacks.Ionic.dll",
       "size": 5149696,
-      "sha256": "b86a004671c96fbf009cfcc17be1bba1309cc81bf77a1bb6e9bb4abf494213d4"
+      "sha256": "7c88934b52fe6ce90e40c73a0720909c5d61306ab56cdf1f6679c770f1408c32"
     },
     {
       "path": "IconPacks.Lucide.dll",
       "size": 7257088,
-      "sha256": "155ba2da4ba67193255923ed7b96108c4df6b6bcb00c72ae29c7735ed289cb14"
+      "sha256": "09b7d1fff3521e7adb76d0c7945c363a10af1c46d9908beccc25fc19547ec453"
     },
     {
       "path": "IconPacks.Material.dll",
       "size": 7251968,
-      "sha256": "66c065c10937b251a52cc44f3231b5888b60a9c211ad521e70fe0080225d31c2"
+      "sha256": "02731558c8954a61bb9aacfddd4042f628bab898a5052ea1ba5e1249eae9ed2b"
     },
     {
       "path": "IconPacks.MaterialCommunity.dll",
       "size": 10482176,
-      "sha256": "9ab06dacc1a9af594d2006686fc65344468672bf368018fffb13e5b11f7b36bc"
+      "sha256": "103f8d8f2ecb58d0ecb82fc39e266eb76a15070dda52c20b224279ee4e983a26"
     },
     {
       "path": "IconPacks.Remix.dll",
       "size": 4355072,
-      "sha256": "f15daa7eb46d0c63506f9b935e97e92a9d920e11f087da0da5508a47e3a4f723"
+      "sha256": "9a56c73472058cdf3f5c84c96529d84483d4835cce1c0e8b34e91a429ff03c1b"
     },
     {
       "path": "IconPacks.Tabler.dll",
       "size": 21649408,
-      "sha256": "d71fc93441cfa952ee4da0e6e70aea4d331509edd73fd3ca2eb94dfc165e6008"
+      "sha256": "10c321f46b75f659535e5af9ed20bc02bd169e898abe6c7e16dafefe26428e8c"
     },
     {
       "path": "IconPacks.Tags.dll",
       "size": 1927680,
-      "sha256": "5fee976f3227668be2f08c1c7c37c464d39739a791221c276ab0d019ed415120"
+      "sha256": "82d39f312d3c3ff98cd42344661160606192780f8b24b4ea7d0836019b2e10ea"
     },
     {
       "path": "icons/convert.svg",
@@ -85,18 +85,18 @@
     },
     {
       "path": "plugin.json",
-      "size": 3125,
-      "sha256": "4f52903f64507d6f4dd73d8774ee58f59fbb9e3164d62a1d9f990a0041f56b38"
+      "size": 3072,
+      "sha256": "37b439ec0392dc67b6b60bd56da00a4eafc6cdc2aa1af00ab5c58c2185112c84"
     },
     {
       "path": "README.md",
-      "size": 4124,
-      "sha256": "f676803d0d87c3ffec9b96441a5a89919be30f2226b1366b842f51181f773c6d"
+      "size": 3832,
+      "sha256": "a16fe22995b62482d3375d2fa66288aa97fb137c3f273be402394e4ff8502a3e"
     },
     {
       "path": "README.zh.md",
-      "size": 3907,
-      "sha256": "e6c40536630808cebee554b5070a336637726633df0ac36729bf0581455fbf33"
+      "size": 3641,
+      "sha256": "bb318d90fd2858dbf5cecf4f463d4686788164bced1f07ebabdfe0bedbfda546"
     },
     {
       "path": "svg_union.dll",

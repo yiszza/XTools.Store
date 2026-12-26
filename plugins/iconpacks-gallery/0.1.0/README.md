@@ -38,10 +38,9 @@ Star an icon to add it to Favorites. Use **Page size** to show 120, 240, or 360 
 
 ## Convert an SVG to Path data
 
-1. Attach an `.svg` file to the launcher and run `convertShapetoPath`, or open the converter first.
-2. Load an SVG with **Choose SVG** (or **Ctrl+O**) or **Paste SVG** (or **Ctrl+V**). Pasting accepts an SVG file in the clipboard, raw SVG markup, or text containing the path to an existing `.svg` file.
-3. Compare the original SVG on the left with the merged mono-color Path preview on the right.
-4. Hover the Path data box and click copy, or press **Enter**.
+1. Attach an `.svg` file to the launcher and run `convertShapetoPath`. If you attach multiple files, the converter loads the first available SVG file.
+2. Compare the original SVG on the left with the merged monochrome path on the right.
+3. Hover over the Path data box and click copy, or press **Enter**.
 
 The converter preserves the original viewBox with the same two canvas markers as the gallery. For example, `viewBox="10 20 100 80"` adds `M10 20zM110 100z` at the start of the Path. Without a viewBox, the converter returns the merged path unchanged.
 
@@ -53,7 +52,6 @@ Conversion outputs geometry only. Every visible fill and stroke is merged into o
 
 - The bundled icon packs and SVG converter work locally without network access.
 - Favorites, recent exports, and the preferred export format are stored in the plugin's local storage.
-- SVG markup pasted into the converter is written to a temporary file only while conversion and preview rendering need it, then removed.
 - Original SVG files and the browser or system files are never modified.
 
 ## Notes

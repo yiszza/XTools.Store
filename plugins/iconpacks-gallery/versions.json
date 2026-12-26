@@ -41,18 +41,18 @@
       "readmes": [
         {
           "path": "README.md",
-          "size": 4124,
-          "sha256": "f676803d0d87c3ffec9b96441a5a89919be30f2226b1366b842f51181f773c6d"
+          "size": 3832,
+          "sha256": "a16fe22995b62482d3375d2fa66288aa97fb137c3f273be402394e4ff8502a3e"
         },
         {
           "path": "README.zh.md",
-          "size": 3907,
-          "sha256": "e6c40536630808cebee554b5070a336637726633df0ac36729bf0581455fbf33"
+          "size": 3641,
+          "sha256": "bb318d90fd2858dbf5cecf4f463d4686788164bced1f07ebabdfe0bedbfda546"
         }
       ],
-      "filesSha256": "e9c2e23460609f7e07439e9b853d91528bc92de25a9d32d9388c2eb055a3c3e9",
+      "filesSha256": "d41e251ef1c5cac8d13fa74447215d06a1487dd9ed14fe8b4af0b62e6e94f0b2",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release"
+      "changelog": ""
     }
   ]
 }

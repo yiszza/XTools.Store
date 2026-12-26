@@ -48,10 +48,10 @@
           "sha256": "71140dfec8129b109cf30f20000c7b3a43ee05bf4d4dc6821c5b08941b4c1c90"
         }
       ],
-      "filesSha256": "fbd63c6bb8f9543f860a348a930e2880e0fff2a229f53ca7733927748d24fc37",
+      "filesSha256": "398b02d3dc9cebbec1b7e14b65691aa97b5a98bfe599000e01e479338402459f",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "58656fe9a4072b9e568a8da6eaab5fab1228a59f9d2e1e8da1f67d1f6ccb6182"
+      "changelog": "",
+      "versionsSha256": "0113d3042fb9af095b0b3739619f89365ded3388c5578c0814e5109745427276"
     },
     {
       "id": "color",
@@ -102,10 +102,10 @@
           "sha256": "eed8d2a9876e89a2a2fdbafc70d270733091273cedaa310fde627ce70cbf844f"
         }
       ],
-      "filesSha256": "d7b2ac52544733647d6e656d7536ead34bfd2173b762549741a2a6198685dfc6",
+      "filesSha256": "3e39d884731c5338f41a916611f6077be55a44db2ff93e968798600c6fff84fd",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "9dcf3147e9bee3bd834561c4cffa73a59810f343ab3ea8f94f6c20adc34863b7"
+      "changelog": "",
+      "versionsSha256": "1227a4dfdfdaa26d7fca3124cfeffe7462556dab05a717d6d014bacc42cb55fa"
     },
     {
       "id": "encode",
@@ -155,10 +155,10 @@
           "sha256": "f05170e2d09527f06f6d87ab1c390ff044bd78af0b56fa70e37c729cf765241e"
         }
       ],
-      "filesSha256": "58363d48ed75ed3a8990047b49bfb7fcf82c34614168e2dcb12c588c862b9c9d",
+      "filesSha256": "7744b6254c571875b0b3898981e9c13d748db38dbb947ae5b7816787f5bbac73",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "43e5bca3be05b39f1bd397c7b5226edaebdf5d6a7b3de2a2c5f3292e08ab5227"
+      "changelog": "",
+      "versionsSha256": "5e6a5d92944db3cfdbfd7f0f1cabca55f18c3245f93d1e5cddb6c6f677401840"
     },
     {
       "id": "file-index",
@@ -205,10 +205,10 @@
           "sha256": "f55f86aa382e4c3d6e20e651607840f1114cf926b98be5291e6422a00f60fa18"
         }
       ],
-      "filesSha256": "ef6ed5ca3b23683e7944f061a83e389e87be2b288afcf3e4fa5ffe0a6d38b916",
+      "filesSha256": "42361cb058cc306199d6ac080badb27ced96fb741050f51fa7d71f48569ffaa0",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "1612b7d58f5b7a594b40ada5ecbdd9444dfbc1afa50fa78573a13f339ac32e33"
+      "changelog": "",
+      "versionsSha256": "fbb9a3eaf4c042e31d350e2295ef3bf4cd77df902fd9dfce76d30e317b31e09c"
     },
     {
       "id": "iconpacks-gallery",
@@ -249,19 +249,19 @@
       "readmes": [
         {
           "path": "README.md",
-          "size": 4124,
-          "sha256": "f676803d0d87c3ffec9b96441a5a89919be30f2226b1366b842f51181f773c6d"
+          "size": 3832,
+          "sha256": "a16fe22995b62482d3375d2fa66288aa97fb137c3f273be402394e4ff8502a3e"
         },
         {
           "path": "README.zh.md",
-          "size": 3907,
-          "sha256": "e6c40536630808cebee554b5070a336637726633df0ac36729bf0581455fbf33"
+          "size": 3641,
+          "sha256": "bb318d90fd2858dbf5cecf4f463d4686788164bced1f07ebabdfe0bedbfda546"
         }
       ],
-      "filesSha256": "e9c2e23460609f7e07439e9b853d91528bc92de25a9d32d9388c2eb055a3c3e9",
+      "filesSha256": "d41e251ef1c5cac8d13fa74447215d06a1487dd9ed14fe8b4af0b62e6e94f0b2",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "1985703d40d5219db20e8f2a4fb87d5cb4cc0707f20562f541104da7bd75afdb"
+      "changelog": "",
+      "versionsSha256": "f766edaa3e54e7235c7a3e691cc4df51e981814e63097ec108e38f7a158557d4"
     },
     {
       "id": "json-editor",
@@ -307,10 +307,10 @@
           "sha256": "634f1c91b1e6d35f324b871675a8e6e98ad4a21fc24294738cf2512e75e15d3a"
         }
       ],
-      "filesSha256": "23976c668fc4843ff91649b74c4e709e3abff5513a17d2b3ea41398d4866c1f1",
+      "filesSha256": "eee00ac24dad9821b7eb92954794c543fe951969527e31a2b2d76b7894cf4587",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "a31a0aa53af80c478d1be82e6a199a638ec5ff0111210292535e561a79f045c8"
+      "changelog": "",
+      "versionsSha256": "ba0efba783f0d888489be58321739a712f8c5112f4717c09ddeede97c2eb9a55"
     },
     {
       "id": "power-display",
@@ -358,10 +358,10 @@
           "sha256": "5abc0a95ddfa29e26b7fc1d64f3c036e8718e82920ca0ef544b4827d53201829"
         }
       ],
-      "filesSha256": "97c140789d9fe48816b62fadb4e122b4f0973077545df04bc39a14af10536fab",
+      "filesSha256": "75eeaefe8f93dd224c47a7470299585c1afd39ab06d52c6adff9e22983db8ff7",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "ce30a20654842c03bf0dbb64c246de1a9d31bef750df422b75a65aaba644920c"
+      "changelog": "",
+      "versionsSha256": "347a1a0e4487845a7d6dbd2035947dddf50373ec90a91f33b2f5c50ee92f0852"
     },
     {
       "id": "screenshot",
@@ -413,10 +413,10 @@
           "sha256": "537f4e730af278e8269635c8a3c2ba6f215dc2c2179b1372bc8c580960f89d4c"
         }
       ],
-      "filesSha256": "ba5f1bf8658fd4c7e17424dc7b76d0b37f6f868644e704758d8ca9adda199996",
+      "filesSha256": "82cc7796c685c21aac6bbf128f7e2f16218193237803b373d28b882878bf6c02",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "79d37609337c29a8e38161f45a1e8f95729ef5a21543fa5eebe99694e831787a"
+      "changelog": "",
+      "versionsSha256": "53853672b2ce175b1dde0cc1bfa63be2a336ed40ca6e2231907e369ba981a49e"
     },
     {
       "id": "systemtools",
@@ -461,10 +461,10 @@
           "sha256": "40246edaab96fcf5cef002798c1174fea6ac18ec9a552483b10635c86060baff"
         }
       ],
-      "filesSha256": "b7f7cd2f0a36156cca4d752942ecb2b34867a32555cf75e77de9cfd23ec91509",
+      "filesSha256": "3134f1c344b65e2db921428a259d749bc06dddedf2b8a8c10fdbc2dab85b8dfd",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "8f4ecc46f25bdf6d5151d9596c7a03acc44dfd77e072e36cf126836f8d86f5fa"
+      "changelog": "",
+      "versionsSha256": "09fea889fa2a2574efc263e973dc9ee7001fa5f6d4d7ca89ec85e58845fe3fc5"
     },
     {
       "id": "timestamp",
@@ -508,10 +508,10 @@
           "sha256": "59c92502bd19d1fa96f17a5320cf8703bc1308f64e87d780a6af7fda071f3a6c"
         }
       ],
-      "filesSha256": "b3b256e9813e99472f27cb53afc8d8ea599e6d534edd729b98d3764aa8f06069",
+      "filesSha256": "b0dd0f2f36e5d9aea81197ca203edfac8c05145d16a097156561b5a5e9bbdc25",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "6d8ae57577a7b088692ab3a9e82638452b5ad9d6c1f78c24bff0abaa75baba2c"
+      "changelog": "",
+      "versionsSha256": "ac39c91f4f410b1bf4da15f83c69867d1f42efe8f4b767571a053b0d4aea8cda"
     },
     {
       "id": "todo",
@@ -559,10 +559,10 @@
           "sha256": "9234462bf428ba8a2a5aea8dc3ae4aeb8d32c2e0d8331301b201d6f205cb912b"
         }
       ],
-      "filesSha256": "61bb686cce12aa50b765cefaac632255839f73cead03ab8be1c7531b27a2d7ba",
+      "filesSha256": "08332f6d1ed51e9f341085518b15c547dd8b64a233a1b50f8d4da197971f8525",
       "publishedAt": "2026-12-26",
-      "changelog": "Initial release",
-      "versionsSha256": "f04bf971f56afcfae98a86f50de1bcc3f5677eeda836ad57e2bc897164c8aad5"
+      "changelog": "",
+      "versionsSha256": "29e1dc13ffdfa4a560db3d9f77ba3b11cb3e12928ad060ef0d0b4bcb10d0aab9"
     }
   ]
 }
