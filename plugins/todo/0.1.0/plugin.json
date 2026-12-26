@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "todo",
+  "name": "Todo & Reminders",
+  "description": "Quickly capture todo items and get reminded while XTools is running, with complete, snooze and restart catch-up",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Todo.dll",
+  "entryType": "Todo.TodoPlugin",
+  "tags": [
+    "Todo",
+    "Reminders",
+    "Tasks",
+    "Productivity"
+  ],
+  "locales": {
+    "zh": {
+      "name": "待办事项与提醒",
+      "description": "快速记下待办事项，在 XTools 常驻期间准时提醒，支持完成、稍后提醒和重启补提醒",
+      "tags": [
+        "待办",
+        "提醒",
+        "清单",
+        "效率"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "tasks",
+      "name": "Todo List",
+      "description": "Open the todo list and capture tasks with optional time reminders; type todo or reminder followed by content to prefill a draft, then press Add or Enter to save",
+      "icon": "icon.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "todo",
+          "tasks",
+          "reminder",
+          "reminders",
+          "task"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "待办列表",
+          "description": "打开待办列表，记录带时间提醒的任务；输入 todo、待办 或 提醒 加内容可预填草稿，按新增或回车保存",
+          "keywords": [
+            "待办",
+            "提醒",
+            "待办事项",
+            "任务",
+            "清单"
+          ]
+        }
+      }
+    }
+  ]
+}

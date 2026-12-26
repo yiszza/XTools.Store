@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "systemtools",
+  "versions": [
+    {
+      "id": "systemtools",
+      "version": "0.1.0",
+      "name": "System Tools",
+      "description": "Quick access to common Windows commands: power, recycle bin, admin tools, disk space, system summary, network, terminals",
+      "author": "XTools",
+      "tags": [
+        "System",
+        "Tools"
+      ],
+      "locales": {
+        "zh": {
+          "name": "系统工具",
+          "description": "电源、回收站、管理工具、磁盘空间、系统概览、网络、终端等常用 Windows 系统命令的快捷入口",
+          "tags": [
+            "系统",
+            "工具"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "results"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 395,
+        "sha256": "89a05211fea920bf9b273316ea0bcf3a78d818c73477159b8c175d3b8dad32ad"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 5526,
+          "sha256": "4a57a356ec0822357b8581dd52e6f6e5bc6539da27c634899153f59ac615b4ac"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 5385,
+          "sha256": "40246edaab96fcf5cef002798c1174fea6ac18ec9a552483b10635c86060baff"
+        }
+      ],
+      "filesSha256": "b7f7cd2f0a36156cca4d752942ecb2b34867a32555cf75e77de9cfd23ec91509",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

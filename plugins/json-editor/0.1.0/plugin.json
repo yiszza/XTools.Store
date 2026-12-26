@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "json-editor",
+  "name": "JSON Editor",
+  "description": "Paste JSON to validate it instantly, locate errors, format, minify, browse the tree, and copy the result",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Json.dll",
+  "entryType": "Json.JsonPlugin",
+  "tags": [
+    "JSON",
+    "Formatter",
+    "Editor"
+  ],
+  "locales": {
+    "zh": {
+      "name": "JSON 编辑器",
+      "description": "粘贴 JSON，立即看到是否合法，能定位错误、格式化、压缩、浏览树并复制结果",
+      "tags": [
+        "JSON",
+        "格式化",
+        "编辑器"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "edit",
+      "name": "Edit JSON",
+      "description": "Open the JSON editor with live validation, two-space formatting, minification, text or tree view, and copy result",
+      "icon": "icon.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "json",
+          "json editor",
+          "format json",
+          "minify json",
+          "formatter"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "编辑 JSON",
+          "description": "打开 JSON 编辑器：实时校验、两空格格式化、压缩、切换文本或树视图并复制结果",
+          "keywords": [
+            "JSON 编辑器",
+            "格式化JSON",
+            "压缩JSON",
+            "格式化",
+            "压缩"
+          ]
+        }
+      }
+    }
+  ]
+}

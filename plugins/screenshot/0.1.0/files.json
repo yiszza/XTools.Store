@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "screenshot",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "icon.svg",
+      "size": 407,
+      "sha256": "b21dc7492279e0c2bb0a3f3fd37920d30b6f88a1ad0797d21ad32d5604e16112"
+    },
+    {
+      "path": "icons/capture-ocr.svg",
+      "size": 495,
+      "sha256": "f63143934caf1f68daf717da71902cdfba894a13f08649acb7de69d5603d1f56"
+    },
+    {
+      "path": "icons/capture-translate.svg",
+      "size": 540,
+      "sha256": "42c0e9588c544b687ac6223a6f3a083c2ab7630a038b3a9e91ca978574f02977"
+    },
+    {
+      "path": "icons/long.svg",
+      "size": 412,
+      "sha256": "f269ac5ca70f6ef370326ce3d3cc287c65c4b5a3f5faa2c02500075fa93fa1f9"
+    },
+    {
+      "path": "icons/ocr.svg",
+      "size": 346,
+      "sha256": "8d5c705ede5ca89de16d287fbf892e98e253307dc3475d44e15459bcec23e8b2"
+    },
+    {
+      "path": "icons/quick.svg",
+      "size": 433,
+      "sha256": "7d1746d5a2835d0508a1d7d902fc882eab2acbefadf1d892362faa6a29b1386b"
+    },
+    {
+      "path": "icons/recent.svg",
+      "size": 326,
+      "sha256": "89fef3312a3c78b6bd5c3d2cff5ff1da8de5c59ba3ed4a2a3335c50c60e8df77"
+    },
+    {
+      "path": "icons/translate.svg",
+      "size": 391,
+      "sha256": "e589809467a4544d6c832ceb8d15f24e61869681b24e597f0c0195420281a08e"
+    },
+    {
+      "path": "plugin.json",
+      "size": 9540,
+      "sha256": "29fc1eda7da84ac902054a0ed25c2e5d8771b8ecb00797969b27599b59de6ef8"
+    },
+    {
+      "path": "README.md",
+      "size": 5620,
+      "sha256": "081b1c6fc69b963458fac617403e7750d9ea6f0cbf85581ee00e49f0da1937b9"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 5178,
+      "sha256": "537f4e730af278e8269635c8a3c2ba6f215dc2c2179b1372bc8c580960f89d4c"
+    },
+    {
+      "path": "Screenshot.deps.json",
+      "size": 4072,
+      "sha256": "59e37fae525a357c2e8cdb965aaf25daa8f756cfd1c698a0f251db079b81c0f7"
+    },
+    {
+      "path": "Screenshot.dll",
+      "size": 431616,
+      "sha256": "9562a7fc242a06a743868dcda05bc9e30ae622bb2b17b78573af29e015ad591f"
+    },
+    {
+      "path": "Screenshot.Localization.dll",
+      "size": 100352,
+      "sha256": "abb0db24b53ab886e9d17b691d126f62ca33d3d517b71eda9c667f1c0ee15de5"
+    },
+    {
+      "path": "Sdcb.SimdPaddleOCR.dll",
+      "size": 2219008,
+      "sha256": "a19f836064037f509dfe3665a20993b7461b081f9ce7d5f4d64a8ccc117bb127"
+    },
+    {
+      "path": "Sdcb.SimdPaddleOCR.ModelProvider.dll",
+      "size": 7680,
+      "sha256": "6a1a198d3aa9776998bf782debd5324eb0d0a5fcb857882ddba767f6b7210c23"
+    },
+    {
+      "path": "Sdcb.SimdPaddleOCR.Models.ChineseV6Tiny.dll",
+      "size": 6285824,
+      "sha256": "2e2556c086d7297ba25947534aeb181d02864f932a2a0a817d69fbc2c1f1dedf"
+    },
+    {
+      "path": "Sdcb.SimdPaddleOCR.Models.TextLineOrientation.dll",
+      "size": 1026048,
+      "sha256": "c08ccb09b99e137989c6abfbae3dbf01c5b87709d350b745402a836e35cfab20"
+    }
+  ]
+}

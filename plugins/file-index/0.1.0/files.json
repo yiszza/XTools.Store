@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "file-index",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "icon.svg",
+      "size": 382,
+      "sha256": "a61c2b2115b25aec3e6d697eda389d9b486a38893c2651641b263e8420ab3c97"
+    },
+    {
+      "path": "icons/search.svg",
+      "size": 369,
+      "sha256": "ded720206a6451972c770ec36e2a719a01618223be72fadf7201bacbe07d5968"
+    },
+    {
+      "path": "icons/status.svg",
+      "size": 303,
+      "sha256": "204a239328017bb025274b9d21dd681235b62cb3446bf16790c9ce5f2f42b3e9"
+    },
+    {
+      "path": "icons/types/app.svg",
+      "size": 371,
+      "sha256": "193d435172577fff0301250390a0374b3f799eaa2f6ad213e8690c3884248b23"
+    },
+    {
+      "path": "icons/types/archive.svg",
+      "size": 731,
+      "sha256": "3562a9fff21cc5ba8ac269cff46ae911629f9da4c5edf0c89c193b219a9ace7f"
+    },
+    {
+      "path": "icons/types/audio.svg",
+      "size": 278,
+      "sha256": "ec570bfb4d2d0d11e8aa7d9ff40fb0d4bdb77406f2b296bccaeee612c945b716"
+    },
+    {
+      "path": "icons/types/book.svg",
+      "size": 482,
+      "sha256": "a94c0aa3c0fe06bf11e1925a927be34f34e179eb11d9a4461d6317e5ba39a09b"
+    },
+    {
+      "path": "icons/types/code.svg",
+      "size": 427,
+      "sha256": "da191dbc59ab3854f5988b38160f06c0ca072ba8313093a726097df1416b9406"
+    },
+    {
+      "path": "icons/types/config.svg",
+      "size": 530,
+      "sha256": "394b3b1f742d63bef80eb997f7fc2ba8c0ba7dd48b0eddaa0e349c940c7d5e7f"
+    },
+    {
+      "path": "icons/types/data.svg",
+      "size": 372,
+      "sha256": "2494e573f6838beb51b89dde22c668313faf23d9899b4d27024d0beffa3d569d"
+    },
+    {
+      "path": "icons/types/database.svg",
+      "size": 778,
+      "sha256": "3cac7d15bde5e8bc30528eecdf31b03d103c4d069cd93a7a0b03add839d69f7d"
+    },
+    {
+      "path": "icons/types/design.svg",
+      "size": 467,
+      "sha256": "3a286527d32ece8303b7b92dc37e0faf6f7ec7ca4bc25eeea26eae887d100eb9"
+    },
+    {
+      "path": "icons/types/disk.svg",
+      "size": 383,
+      "sha256": "ff0bd0c2dfc164e7d10cf48ab7b742847198a09e8b98f76f89abfb6b91e0a5a6"
+    },
+    {
+      "path": "icons/types/file.svg",
+      "size": 354,
+      "sha256": "d50306efd42496ea042dd093c8d50deed213e39f1ca86b743e0fba259d6551a7"
+    },
+    {
+      "path": "icons/types/folder.svg",
+      "size": 354,
+      "sha256": "8950da221259b3d0ae0f42d2b94de2b3963b49155b22896f53c53a9dbed02d66"
+    },
+    {
+      "path": "icons/types/font.svg",
+      "size": 274,
+      "sha256": "eb7a28cb88e3abaaef64b567803b279190449076b24324ec47fd1719ceff38f7"
+    },
+    {
+      "path": "icons/types/image.svg",
+      "size": 374,
+      "sha256": "8b02663fca6d7f133c3b70c350af2af0ea516814b671b4d0dd7e127c62d0c922"
+    },
+    {
+      "path": "icons/types/installer.svg",
+      "size": 460,
+      "sha256": "edd560be5736283799210ccbbc9c9eb08b23406ad0d0f5f96eebc132d8f11347"
+    },
+    {
+      "path": "icons/types/library.svg",
+      "size": 379,
+      "sha256": "b26cb76c2009cb7604a65e58a1877863341d76f0e11f2382e824e795638bb75b"
+    },
+    {
+      "path": "icons/types/markdown.svg",
+      "size": 355,
+      "sha256": "ebd1cbcbe35d4d5073402272205628454e2d8dc6909488dd9890c7daa7c85aad"
+    },
+    {
+      "path": "icons/types/pdf.svg",
+      "size": 389,
+      "sha256": "21b722502cc4d3ffe662189efde61c6db06ff20b7afeb49d3bab99caf05b10ee"
+    },
+    {
+      "path": "icons/types/project.svg",
+      "size": 434,
+      "sha256": "ff93f9f0d30f3b2e297dbdacfc90f65b4c017049ae3c8ff65576f78f81f0c1bf"
+    },
+    {
+      "path": "icons/types/script.svg",
+      "size": 594,
+      "sha256": "eb1e43929e1e11e5ef3fa831aa0bc7d56ca1050461ac1da179e228d23c2becd0"
+    },
+    {
+      "path": "icons/types/sheet.svg",
+      "size": 622,
+      "sha256": "88907ca6639f7938768646dd25427f407f98247e6574e05fd38042e394d70d25"
+    },
+    {
+      "path": "icons/types/shortcut.svg",
+      "size": 309,
+      "sha256": "ccc156ffb4a4a0391f279b30eb0c11dc210f990c4da76be381d566e5651318db"
+    },
+    {
+      "path": "icons/types/slides.svg",
+      "size": 479,
+      "sha256": "2997d5d0d8d596f0fae45183cddf492b67da3e48d04dfb0b20fb655c4e2e70fb"
+    },
+    {
+      "path": "icons/types/text.svg",
+      "size": 474,
+      "sha256": "6068dd1b39b925150e6dff7f24e7c756f2d15d2a2938c7bbcea9e1e760bce495"
+    },
+    {
+      "path": "icons/types/video.svg",
+      "size": 816,
+      "sha256": "83dcdf5182bc60402e59a1d425dbe0c29f310c5f98d2fae86687ee1f8259b4be"
+    },
+    {
+      "path": "icons/types/web.svg",
+      "size": 317,
+      "sha256": "7d5aef6b301774a1b45c41e963cf8688225fb7e479396968699fafba0b5dd1b5"
+    },
+    {
+      "path": "icons/types/word.svg",
+      "size": 485,
+      "sha256": "134b12c7b8233148d126cb3792023eb3d01ce5f1546287c8d053fc5f1aef0475"
+    },
+    {
+      "path": "Index.deps.json",
+      "size": 820,
+      "sha256": "fd13b0ff6a81f9bbbf11d11c0d4fa4ae60c8677db1b2d746603e706324e01cad"
+    },
+    {
+      "path": "Index.dll",
+      "size": 76288,
+      "sha256": "862d33429e6f3b0f6ae1edb030cdc6b87bd1e2e41b07720c634b70ad2733d2b5"
+    },
+    {
+      "path": "Index.Localization.dll",
+      "size": 15360,
+      "sha256": "9229b44f387e0e4a290827ce8cc7bb37fa7a0f1d1d114ba9a4ea588443f73731"
+    },
+    {
+      "path": "plugin.json",
+      "size": 2511,
+      "sha256": "e71d158532b3c41f9b61ebbd54bdfc2f69b81ae4b51a5fa45f42fe511dda8119"
+    },
+    {
+      "path": "PulseIndex/Pulse.Index.exe",
+      "size": 2360832,
+      "sha256": "c069320c42e4bbdc8f05a3b827bec9bafd82f092ced7a38277d5eac71301a261"
+    },
+    {
+      "path": "README.md",
+      "size": 3160,
+      "sha256": "9a39632d4d526f4fae386fc8d22970efb065eb95f61d073c3c2e3c39a1fa7d3d"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 3022,
+      "sha256": "f55f86aa382e4c3d6e20e651607840f1114cf926b98be5291e6422a00f60fa18"
+    }
+  ]
+}

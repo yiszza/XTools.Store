@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "encode",
+  "name": "Encoding Converter",
+  "description": "Convert text locally between Base64, URL, HEX and Unicode escapes in both directions with common character sets",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Encode.dll",
+  "entryType": "Encode.EncodePlugin",
+  "tags": [
+    "Encode",
+    "Decode",
+    "Base64",
+    "URL",
+    "HEX"
+  ],
+  "locales": {
+    "zh": {
+      "name": "编码转换工具",
+      "description": "在本地完成文本与 Base64、URL、HEX、Unicode 转义之间的双向转换，支持常用字符集",
+      "tags": [
+        "编码",
+        "解码",
+        "Base64",
+        "URL",
+        "HEX"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "convert",
+      "name": "Encoding Converter",
+      "description": "Open the encoding panel to convert text to and from Base64, URL encoding, HEX and Unicode escapes with UTF-8, UTF-16LE, GBK and GB18030",
+      "icon": "icon.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "encode",
+          "decode",
+          "base64",
+          "urlencode",
+          "hex"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "编码转换",
+          "description": "打开编码转换面板：在文本与 Base64、URL、HEX、Unicode 转义之间双向转换，支持 UTF-8、UTF-16LE、GBK 与 GB18030",
+          "keywords": [
+            "编码转换",
+            "解码",
+            "url解码",
+            "url编码",
+            "unicode"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "color",
+  "versions": [
+    {
+      "id": "color",
+      "version": "0.1.0",
+      "name": "Color Picker",
+      "description": "Pick a pixel from the screen and copy its color, or convert between HEX, RGB and HSL and reuse recent colors in a panel",
+      "author": "XTools",
+      "tags": [
+        "Color",
+        "Picker",
+        "HEX",
+        "RGB",
+        "HSL"
+      ],
+      "locales": {
+        "zh": {
+          "name": "取色器",
+          "description": "从屏幕点选像素并复制色值，也能在面板里转换 HEX、RGB、HSL 和复用最近颜色",
+          "tags": [
+            "颜色",
+            "取色",
+            "HEX",
+            "RGB",
+            "HSL"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 311,
+        "sha256": "8210444e012b52ea5275dbbf453458845c1d88fbde0b9f639fea69eef030eb78"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2536,
+          "sha256": "ba76d8c075453b9b7422ee192f8a7d35f72b50ce1ca038099de28743c9ceaa96"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2392,
+          "sha256": "eed8d2a9876e89a2a2fdbafc70d270733091273cedaa310fde627ce70cbf844f"
+        }
+      ],
+      "filesSha256": "d7b2ac52544733647d6e656d7536ead34bfd2173b762549741a2a6198685dfc6",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

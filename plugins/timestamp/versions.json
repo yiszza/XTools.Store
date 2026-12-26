@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "timestamp",
+  "versions": [
+    {
+      "id": "timestamp",
+      "version": "0.1.0",
+      "name": "Timestamp Tools",
+      "description": "Convert between Unix timestamps and local date-time values",
+      "author": "XTools",
+      "tags": [
+        "Time",
+        "Convert"
+      ],
+      "locales": {
+        "zh": {
+          "name": "时间戳工具",
+          "description": "在 Unix 时间戳与本地日期时间之间互相转换",
+          "tags": [
+            "时间",
+            "转换"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "results"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 374,
+        "sha256": "92fe162bcd5ecd31e8abbe89c2071cae329cd256330321dfff388fc9569387ce"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2665,
+          "sha256": "60caa9c669156c40aec2ee434cab719d3b42e0f90817c170963e71103a824427"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2516,
+          "sha256": "59c92502bd19d1fa96f17a5320cf8703bc1308f64e87d780a6af7fda071f3a6c"
+        }
+      ],
+      "filesSha256": "b3b256e9813e99472f27cb53afc8d8ea599e6d534edd729b98d3764aa8f06069",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

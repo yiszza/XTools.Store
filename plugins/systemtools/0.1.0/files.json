@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "id": "systemtools",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "icon.svg",
+      "size": 395,
+      "sha256": "89a05211fea920bf9b273316ea0bcf3a78d818c73477159b8c175d3b8dad32ad"
+    },
+    {
+      "path": "icons/appwiz-alt.svg",
+      "size": 388,
+      "sha256": "60c83a25b19e8c89fef5fb3892ecd541b54e34e0f9d8f99b6699e6cac5f146ea"
+    },
+    {
+      "path": "icons/broom.svg",
+      "size": 389,
+      "sha256": "e73a1e2d152a4a5290230c922dad2c1ff34b67a5c311e677aedcb545fe631f91"
+    },
+    {
+      "path": "icons/calc.svg",
+      "size": 394,
+      "sha256": "50b38c0a0fcccde37f31bc76eab3a37524b8dc6c8d5ca52215a3b8431cca0ad5"
+    },
+    {
+      "path": "icons/calendar.svg",
+      "size": 392,
+      "sha256": "086ff100d1f935131b9ace19f2be1f57990325f549dae5969509b180466d9151"
+    },
+    {
+      "path": "icons/control.svg",
+      "size": 370,
+      "sha256": "109226e7d2f6526a92a325aa47db41698a60a1cb5b4d66266bc7c78619907653"
+    },
+    {
+      "path": "icons/device.svg",
+      "size": 437,
+      "sha256": "2367034df6dc99f3a968b0d040d4913b24fbb1ccbc27bde915c8c4e17c707587"
+    },
+    {
+      "path": "icons/disk.svg",
+      "size": 387,
+      "sha256": "960826ee56b1759ec4a789a764b450516c44909c5928bb564adf6f5613b2c8cf"
+    },
+    {
+      "path": "icons/disks-alt.svg",
+      "size": 387,
+      "sha256": "39ae34d0ea6fa1eab270ae6bcb0ce6d50959ab54dd4e8f119f27ac9b8e082fda"
+    },
+    {
+      "path": "icons/dns.svg",
+      "size": 388,
+      "sha256": "6868579476c6f93d107541a0f486df2f2395bc0d8ddf9a558df01f31b21915d5"
+    },
+    {
+      "path": "icons/dxdiag-alt.svg",
+      "size": 374,
+      "sha256": "6c4586cd54fe82d0a7605b2d893d8a24d8fb1f702174916b02ccddc48afb14c1"
+    },
+    {
+      "path": "icons/env.svg",
+      "size": 386,
+      "sha256": "b5d1daf3f01a4eceb6d48d01023dde8efb03f99a0c8924ad74b7ecdb86dc31b7"
+    },
+    {
+      "path": "icons/explorer.svg",
+      "size": 398,
+      "sha256": "b045301380bc34ecea53899d105fd4ed2cf3ae686b831dc98ce6c3a703f00fef"
+    },
+    {
+      "path": "icons/folder.svg",
+      "size": 387,
+      "sha256": "c31ae91e6bee737c601a935f17d1fe1207756eef1ccfabde995476a8412884be"
+    },
+    {
+      "path": "icons/gauge.svg",
+      "size": 375,
+      "sha256": "2dfb16aff6e3f374cd252628dc5ae7cc94cbc76846050dd050180f572c7219ba"
+    },
+    {
+      "path": "icons/hosts.svg",
+      "size": 409,
+      "sha256": "b2d8f29a6bd090dffbc83cab85c4c0319ef7b1005dfe2a5ab98b247c5af36305"
+    },
+    {
+      "path": "icons/info.svg",
+      "size": 395,
+      "sha256": "242db7556a19fcbd62adb186bd0e3f2f94d9c789b4178c22da25f23af1dd230b"
+    },
+    {
+      "path": "icons/lan.svg",
+      "size": 405,
+      "sha256": "698471de5633b6468d6457d76e39c20be8376767833049509a29630e3cc6f74b"
+    },
+    {
+      "path": "icons/lock.svg",
+      "size": 388,
+      "sha256": "99ebb5f2394b7caf36df834021a33826f671382690d2afe01a1a5269751e2085"
+    },
+    {
+      "path": "icons/log.svg",
+      "size": 387,
+      "sha256": "9ae1d9eacdad0dd7b6d1f2babc5759513fb5237749c0636e16578a82eaf3a588"
+    },
+    {
+      "path": "icons/mac-alt.svg",
+      "size": 404,
+      "sha256": "81dcb474d3719d4d6ad1a29fc3bbabf12dcddb5af0d9ef138e1391cfab5e56f2"
+    },
+    {
+      "path": "icons/msconfig-alt.svg",
+      "size": 404,
+      "sha256": "35a0c045e71f916db132e6107c11db3abf1f5005eccdb4ee8772e29b776d1d2f"
+    },
+    {
+      "path": "icons/network.svg",
+      "size": 395,
+      "sha256": "e67d034444ac9e8abc5d457b608cf6c1cacce01f30f7cb203705a2562d0c915c"
+    },
+    {
+      "path": "icons/notepad.svg",
+      "size": 393,
+      "sha256": "909eeb92cc28d2282cd771edb9e511538ea699c687f9d6c5c9f779643890f7c8"
+    },
+    {
+      "path": "icons/open-temp-alt.svg",
+      "size": 399,
+      "sha256": "1808a4cfb8fe810e86413a8b04a165382cb840091a420e0ea2ac0a75a5a7ef0e"
+    },
+    {
+      "path": "icons/perf-monitor-alt.svg",
+      "size": 370,
+      "sha256": "7309ef13069a176e22fc808f25ab009c7abac57f8f2081e74f9118098b6ce1c7"
+    },
+    {
+      "path": "icons/power.svg",
+      "size": 381,
+      "sha256": "1d85085eaac417ebc279aa414d15335f523992b2f4d702b4a68d3a5c0dd814e8"
+    },
+    {
+      "path": "icons/powershell-alt.svg",
+      "size": 381,
+      "sha256": "1807af8186bebc327193023094aef2da5cff0587b2c9d7e291a10426ffe18613"
+    },
+    {
+      "path": "icons/recyclebin.svg",
+      "size": 391,
+      "sha256": "0384bc129f922f51440de5a4ef103a81cbc9008371f90e6052746a7ec9a3ab6f"
+    },
+    {
+      "path": "icons/registry.svg",
+      "size": 404,
+      "sha256": "685fd4ebb2c5a011d849e33941e207a4cbaa541099f4a41467b844649e738e2c"
+    },
+    {
+      "path": "icons/restart.svg",
+      "size": 370,
+      "sha256": "665177ed55998215661df051d9125a0df6c6642871dcba32099a28a3df04aed5"
+    },
+    {
+      "path": "icons/schedule.svg",
+      "size": 378,
+      "sha256": "74985ff35cafa799b41e83e3ee1767b7f9e7bda2479c87036433000846c4e2b3"
+    },
+    {
+      "path": "icons/services.svg",
+      "size": 391,
+      "sha256": "d2e793ed12f5c450716dc2a31103f6a91b05eda8ac87224724628a3c011fd611"
+    },
+    {
+      "path": "icons/settings.svg",
+      "size": 447,
+      "sha256": "1d5291625499ec4bf24f2d05d2de2a2ebafd5f26b04c1a718f4f2af121aede32"
+    },
+    {
+      "path": "icons/shutdown.svg",
+      "size": 367,
+      "sha256": "985f73f7cee1b72acaf690bac9b263ef4d76bcbc95e1c1045c7455f899cb761f"
+    },
+    {
+      "path": "icons/sleep.svg",
+      "size": 391,
+      "sha256": "f8bb212ad56204718a9261f844fc293e4b9166cc753a11f19cb97a1dcc2d13c9"
+    },
+    {
+      "path": "icons/snip.svg",
+      "size": 399,
+      "sha256": "da7e847fe22b99d22609f6ad8aeeb0646feae46e27aaf170e7da9851e7f26530"
+    },
+    {
+      "path": "icons/sys-pages-alt.svg",
+      "size": 376,
+      "sha256": "1e585d2856a4183a3787b7bd64971c475850d82b290f093f01acf2be8e169b58"
+    },
+    {
+      "path": "icons/sysinfo-alt.svg",
+      "size": 379,
+      "sha256": "340b9bf882d0244a4b4f0c4412e0ba69186d7922a0f30aef252b18650d313091"
+    },
+    {
+      "path": "icons/taskmgr.svg",
+      "size": 397,
+      "sha256": "0f50f807e122a357fbf4736ac1ed5bcf34fd18d7f52da057e03ad9b161ef9232"
+    },
+    {
+      "path": "icons/terminal-alt.svg",
+      "size": 376,
+      "sha256": "d69ecc245ae8cb44a986ac26b6d3464f108f36c0abd11c223b6d565229a7eee3"
+    },
+    {
+      "path": "icons/terminal.svg",
+      "size": 377,
+      "sha256": "3c70253821cfafaf6a9f0499b0b90493b7ff4075afe118762311df7fa28f7145"
+    },
+    {
+      "path": "icons/trash.svg",
+      "size": 397,
+      "sha256": "ca47ead86c9f1291de0cea9bc194cfcb41904cd7db4d31f29739d916af33db68"
+    },
+    {
+      "path": "icons/volume.svg",
+      "size": 386,
+      "sha256": "5121758b5649dbc8d6f4ca28256db06019c798f1153b6786d71117bf811cd34f"
+    },
+    {
+      "path": "plugin.json",
+      "size": 29778,
+      "sha256": "2eafbafe3f71d55b807e3b66e685227c050bbcfed0d134291476f39d90d8999e"
+    },
+    {
+      "path": "README.md",
+      "size": 5526,
+      "sha256": "4a57a356ec0822357b8581dd52e6f6e5bc6539da27c634899153f59ac615b4ac"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 5385,
+      "sha256": "40246edaab96fcf5cef002798c1174fea6ac18ec9a552483b10635c86060baff"
+    },
+    {
+      "path": "SystemTools.deps.json",
+      "size": 15586,
+      "sha256": "e6a12d9946a70a3f3f17d851987c20c720f7c0829684f6eaf25772266246242c"
+    },
+    {
+      "path": "SystemTools.dll",
+      "size": 56832,
+      "sha256": "7a2b6f92a277ca34255f302b858ed1c6c838b9e8f443d611ec6372eae506b780"
+    },
+    {
+      "path": "SystemTools.Localization.dll",
+      "size": 44032,
+      "sha256": "2b4d1f60549d711171e225ebad3f16cf2ceb5881acb94a54069c6d601b7e5e46"
+    }
+  ]
+}

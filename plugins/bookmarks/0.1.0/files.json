@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "bookmarks",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "Bookmarks.deps.json",
+      "size": 848,
+      "sha256": "abdb8932719e0fc254f61b1db5b98cefec7eaedf0d1a679bd1a7d076009afd06"
+    },
+    {
+      "path": "Bookmarks.dll",
+      "size": 219136,
+      "sha256": "ed8686ea4dad29a8f1da4379a3bea396aee7586da2a9d862fe69e3a9936c4dce"
+    },
+    {
+      "path": "Bookmarks.Localization.dll",
+      "size": 82944,
+      "sha256": "2527a9c12642e0c8febfe7a22cde7cebe015a828b7ce9142a82bfc5b24dd6e56"
+    },
+    {
+      "path": "icon.svg",
+      "size": 281,
+      "sha256": "051f6c73d1600571e5c204f1fd1b27541adff644f7588ed8f83a6ab7081ba1c2"
+    },
+    {
+      "path": "icons/find.svg",
+      "size": 489,
+      "sha256": "8cfe7447e86af44565c6cbbed791304763579c05ab7aa4a4a7a0942fe98e3ff2"
+    },
+    {
+      "path": "icons/manage.svg",
+      "size": 374,
+      "sha256": "a479f0d8d2162e3bac1e036719713c22745667b895f1e7633bb8024f51e9e046"
+    },
+    {
+      "path": "plugin.json",
+      "size": 2663,
+      "sha256": "aa140eff24b482a1c1d16860fee3ca9ebb262f50f00fa149e55b059947ea2b77"
+    },
+    {
+      "path": "README.md",
+      "size": 3458,
+      "sha256": "d7d661e54328e2f1741f60b176cde3698adf4e744b25256afe3829023ade1bc7"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 3271,
+      "sha256": "71140dfec8129b109cf30f20000c7b3a43ee05bf4d4dc6821c5b08941b4c1c90"
+    }
+  ]
+}

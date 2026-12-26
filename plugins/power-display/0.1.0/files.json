@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "power-display",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "icon.svg",
+      "size": 395,
+      "sha256": "36b3785c3b99da437222e8e98e89a80270a33bbc6435e35049bf7e9f1ad65a76"
+    },
+    {
+      "path": "icons/down.svg",
+      "size": 332,
+      "sha256": "d04c19b42011b4a59bcc38e708beefdda466e93598b9551821ee14287918a15f"
+    },
+    {
+      "path": "icons/quick.svg",
+      "size": 223,
+      "sha256": "0989e7f60e1518317500aa8c7ce60d25ca3c55d5db77cae763ded4af332bf9fd"
+    },
+    {
+      "path": "icons/up.svg",
+      "size": 332,
+      "sha256": "b3621ea99edcf3b7c24d256e6245c0e3379cdbeceba2ce93287d41d4fc3025bb"
+    },
+    {
+      "path": "plugin.json",
+      "size": 4277,
+      "sha256": "4a79a390975b815e73206f428b892d6ec6ac98d4338c36c609370e5fe3a80f29"
+    },
+    {
+      "path": "PowerDisplay.deps.json",
+      "size": 15593,
+      "sha256": "970a1821065a29fe1450e35188ea35c75bc89b2690034f92f1dac54c492a007e"
+    },
+    {
+      "path": "PowerDisplay.dll",
+      "size": 105472,
+      "sha256": "88a9eb49291210854fbd453f6fa0906fc36e700f98414f811ec32e5e02e1674c"
+    },
+    {
+      "path": "PowerDisplay.Localization.dll",
+      "size": 16384,
+      "sha256": "2d9f550c2ad9a5c198e308fd6e40d97b99595fab99de01698813bacf3f7c3606"
+    },
+    {
+      "path": "README.md",
+      "size": 3135,
+      "sha256": "35f791b1a65055c485d2572b29e2b6be3d61483b9d4c8183cf87fbf4ebb7ff77"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 3114,
+      "sha256": "5abc0a95ddfa29e26b7fc1d64f3c036e8718e82920ca0ef544b4827d53201829"
+    }
+  ]
+}

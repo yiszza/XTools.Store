@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "bookmarks",
+  "name": "Web Quick Open & Bookmarks",
+  "description": "Open saved sites with aliases or keywords and search your own shortcuts plus Chrome and Edge bookmarks",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Bookmarks.dll",
+  "entryType": "Bookmarks.BookmarksPlugin",
+  "tags": [
+    "Bookmarks",
+    "Links",
+    "Shortcuts",
+    "Search"
+  ],
+  "locales": {
+    "zh": {
+      "name": "网页快开与书签",
+      "description": "用别名或关键词直接打开已保存的网址，集中检索自建快捷网址和 Chrome、Edge 书签",
+      "tags": [
+        "书签",
+        "网址",
+        "快捷方式",
+        "搜索"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "find",
+      "name": "Find Bookmarks",
+      "description": "Search your own shortcut sites and imported Chrome or Edge bookmarks; use bm or bookmark terms for pinned and recent items, or go <alias> to open a shortcut",
+      "icon": "icons/find.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "bm",
+          "go",
+          "bookmark",
+          "bookmarks",
+          "find"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "查找书签",
+          "description": "按关键词搜索自建快捷网址和已导入的 Chrome、Edge 书签；输入 bm 或 书签 查看置顶和最近使用，输入 go 别名 直接打开自建网址",
+          "keywords": [
+            "书签"
+          ]
+        }
+      }
+    },
+    {
+      "id": "manage",
+      "name": "Manage Websites",
+      "description": "Open the website manager to add, edit, pin, and delete saved shortcuts, and to import, manually refresh, or remove Chrome and Edge bookmark snapshots",
+      "icon": "icons/manage.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "bmgr",
+          "manage",
+          "bookmark manager",
+          "websites",
+          "shortcuts"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "管理网址",
+          "description": "打开网址管理面板，添加、编辑、置顶、删除自建快捷网址，选择并手动刷新、移除 Chrome、Edge 书签快照",
+          "keywords": [
+            "网址管理",
+            "书签管理",
+            "收藏网址"
+          ]
+        }
+      }
+    }
+  ]
+}

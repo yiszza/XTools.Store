@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "file-index",
+  "versions": [
+    {
+      "id": "file-index",
+      "version": "0.1.0",
+      "name": "File Search",
+      "description": "Find files by filename using the local NTFS full-disk index (MFT/USN); query the local Pulse index service first, or build the index with elevation when it is unavailable",
+      "author": "XTools",
+      "tags": [
+        "Files",
+        "Search",
+        "Index"
+      ],
+      "locales": {
+        "zh": {
+          "name": "文件搜索",
+          "description": "基于 NTFS 全盘索引（MFT/USN）查找文件：优先查询本机 Pulse 索引服务，没有索引服务时可提权建立索引",
+          "tags": [
+            "文件",
+            "搜索",
+            "索引"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 382,
+        "sha256": "a61c2b2115b25aec3e6d697eda389d9b486a38893c2651641b263e8420ab3c97"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 3160,
+          "sha256": "9a39632d4d526f4fae386fc8d22970efb065eb95f61d073c3c2e3c39a1fa7d3d"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3022,
+          "sha256": "f55f86aa382e4c3d6e20e651607840f1114cf926b98be5291e6422a00f60fa18"
+        }
+      ],
+      "filesSha256": "ef6ed5ca3b23683e7944f061a83e389e87be2b288afcf3e4fa5ffe0a6d38b916",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

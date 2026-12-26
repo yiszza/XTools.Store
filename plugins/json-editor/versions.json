@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "json-editor",
+  "versions": [
+    {
+      "id": "json-editor",
+      "version": "0.1.0",
+      "name": "JSON Editor",
+      "description": "Paste JSON to validate it instantly, locate errors, format, minify, browse the tree, and copy the result",
+      "author": "XTools",
+      "tags": [
+        "JSON",
+        "Formatter",
+        "Editor"
+      ],
+      "locales": {
+        "zh": {
+          "name": "JSON 编辑器",
+          "description": "粘贴 JSON，立即看到是否合法，能定位错误、格式化、压缩、浏览树并复制结果",
+          "tags": [
+            "JSON",
+            "格式化",
+            "编辑器"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 476,
+        "sha256": "8b42da6dd95d99c5b5589393eccfd675e1ac05f38372a06009cc8a6b8c3e8df7"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2194,
+          "sha256": "3bbb0e8a59ad9ba3527ca95958563b7e6f38552d3d71070d56e39915b88d9a1b"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2146,
+          "sha256": "634f1c91b1e6d35f324b871675a8e6e98ad4a21fc24294738cf2512e75e15d3a"
+        }
+      ],
+      "filesSha256": "23976c668fc4843ff91649b74c4e709e3abff5513a17d2b3ea41398d4866c1f1",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

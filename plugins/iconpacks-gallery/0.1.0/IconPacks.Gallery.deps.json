@@ -1,0 +1,430 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "IconPacks.Gallery/1.0.0": {
+        "dependencies": {
+          "IconPacks.Gallery.Localization": "1.0.0",
+          "IconPacks.Tags": "1.0.9856.12-build",
+          "SkiaSharp": "3.119.4",
+          "Svg.Skia": "5.1.1"
+        },
+        "runtime": {
+          "IconPacks.Gallery.dll": {}
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.Linux/8.3.1.3": {
+        "runtimeTargets": {
+          "runtimes/linux-arm/native/libHarfBuzzSharp.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-arm64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-loongarch64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-loongarch64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-loongarch64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-musl-arm/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-arm/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-musl-arm64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-arm64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-musl-loongarch64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-loongarch64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-loongarch64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-musl-riscv64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-riscv64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-musl-x64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-musl-x64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-riscv64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-riscv64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-riscv64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-x64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libHarfBuzzSharp.so"
+          },
+          "runtimes/linux-x86/native/libHarfBuzzSharp.so": {
+            "rid": "linux-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x86/native/libHarfBuzzSharp.so"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.macOS/8.3.1.3": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libHarfBuzzSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx/native/libHarfBuzzSharp.dylib"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.Win32/8.3.1.3": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libHarfBuzzSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/libHarfBuzzSharp.dll"
+          },
+          "runtimes/win-arm64/native/libHarfBuzzSharp.pdb": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/libHarfBuzzSharp.pdb"
+          },
+          "runtimes/win-x64/native/libHarfBuzzSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/libHarfBuzzSharp.dll"
+          },
+          "runtimes/win-x64/native/libHarfBuzzSharp.pdb": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/libHarfBuzzSharp.pdb"
+          },
+          "runtimes/win-x86/native/libHarfBuzzSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/libHarfBuzzSharp.dll"
+          },
+          "runtimes/win-x86/native/libHarfBuzzSharp.pdb": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/libHarfBuzzSharp.pdb"
+          }
+        }
+      },
+      "SkiaSharp/3.119.4": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "3.119.4",
+          "SkiaSharp.NativeAssets.macOS": "3.119.4"
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/3.119.4": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx/native/libSkiaSharp.dylib"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Win32/3.119.4": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libSkiaSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/libSkiaSharp.dll"
+          },
+          "runtimes/win-arm64/native/libSkiaSharp.pdb": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/libSkiaSharp.pdb"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/libSkiaSharp.dll"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.pdb": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/libSkiaSharp.pdb"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/libSkiaSharp.dll"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.pdb": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/libSkiaSharp.pdb"
+          }
+        }
+      },
+      "Svg.Skia/5.1.1": {
+        "dependencies": {
+          "HarfBuzzSharp.NativeAssets.Linux": "8.3.1.3",
+          "HarfBuzzSharp.NativeAssets.Win32": "8.3.1.3",
+          "HarfBuzzSharp.NativeAssets.macOS": "8.3.1.3",
+          "SkiaSharp": "3.119.4"
+        }
+      },
+      "IconPacks.Feather/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Feather.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Fluent/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Fluent.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.FontAwesome/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.FontAwesome.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Gallery.Localization/1.0.0": {
+        "runtime": {
+          "IconPacks.Gallery.Localization.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "IconPacks.Hero/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Hero.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Ionic/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Ionic.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Lucide/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Lucide.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Material/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Material.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.MaterialCommunity/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.MaterialCommunity.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Remix/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Remix.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Tabler/1.0.9856.12-build": {
+        "runtime": {
+          "IconPacks.Tabler.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      },
+      "IconPacks.Tags/1.0.9856.12-build": {
+        "dependencies": {
+          "IconPacks.Feather": "1.0.9856.12-build",
+          "IconPacks.Fluent": "1.0.9856.12-build",
+          "IconPacks.FontAwesome": "1.0.9856.12-build",
+          "IconPacks.Hero": "1.0.9856.12-build",
+          "IconPacks.Ionic": "1.0.9856.12-build",
+          "IconPacks.Lucide": "1.0.9856.12-build",
+          "IconPacks.Material": "1.0.9856.12-build",
+          "IconPacks.MaterialCommunity": "1.0.9856.12-build",
+          "IconPacks.Remix": "1.0.9856.12-build",
+          "IconPacks.Tabler": "1.0.9856.12-build"
+        },
+        "runtime": {
+          "IconPacks.Tags.dll": {
+            "assemblyVersion": "1.0.9856.12",
+            "fileVersion": "1.0.9856.12"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IconPacks.Gallery/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "HarfBuzzSharp.NativeAssets.Linux/8.3.1.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RI6A1LgmooU30+4QIyFt5rmBCzP0VzTR+587IJSGvYIsHHWlahFufihYxtraLfsIhW7I8dn6+xX+DZGygOPKWQ==",
+      "path": "harfbuzzsharp.nativeassets.linux/8.3.1.3",
+      "hashPath": "harfbuzzsharp.nativeassets.linux.8.3.1.3.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.macOS/8.3.1.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KPTq0xnslkI6nAo0jh3ptcQPJvZZr7MWYXa2jUe4SnHc9q+JlHElmNXp0sfFoiTgoCX7WOYpYsurypuH9Gehxw==",
+      "path": "harfbuzzsharp.nativeassets.macos/8.3.1.3",
+      "hashPath": "harfbuzzsharp.nativeassets.macos.8.3.1.3.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.Win32/8.3.1.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bx8CE8Js+XGX8PUxAHCBDEORt5aaBYtMN4Hr9QFs57Xithh6yjUyYqksizH6eRDhJkwsGI+SXWmPmMm8lZC9Pw==",
+      "path": "harfbuzzsharp.nativeassets.win32/8.3.1.3",
+      "hashPath": "harfbuzzsharp.nativeassets.win32.8.3.1.3.nupkg.sha512"
+    },
+    "SkiaSharp/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-53NOSUZ1Us+91Sm0uCkIivh/k7jOowRErZT2sIWwPFN9mLUvdxnE6rS4sWo4255+Rd2MWUSF+j0NMZHD6Cke+Q==",
+      "path": "skiasharp/3.119.4",
+      "hashPath": "skiasharp.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fgBOWEqbY012x7gMfJU4ezgz6dfhJb30Z6YdW35h85Zoe39+a8YNbAAwL29ihPfWoppg5AjvyKNzD1oCvlqWwA==",
+      "path": "skiasharp.nativeassets.macos/3.119.4",
+      "hashPath": "skiasharp.nativeassets.macos.3.119.4.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/3.119.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XOpbx/4CReO2wYsq2s6rbvdauc6dntG4Zv499sHGTJ87bwZaFXszFkwql3+FIZMc8kUPeaj3Mx2ezIJmo8a1Kg==",
+      "path": "skiasharp.nativeassets.win32/3.119.4",
+      "hashPath": "skiasharp.nativeassets.win32.3.119.4.nupkg.sha512"
+    },
+    "Svg.Skia/5.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zBcxwGQlEOE1HKFOmcGl/Sl/0aeRajRv/yEE5lRFQqufhIERuuzCHmq6xWK0fyeA+B1uufOR/h5+MHGMatJz4w==",
+      "path": "svg.skia/5.1.1",
+      "hashPath": "svg.skia.5.1.1.nupkg.sha512"
+    },
+    "IconPacks.Feather/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Fluent/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.FontAwesome/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Gallery.Localization/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Hero/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Ionic/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Lucide/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Material/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.MaterialCommunity/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Remix/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Tabler/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IconPacks.Tags/1.0.9856.12-build": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "iconpacks-gallery",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "icon.svg",
+      "size": 469,
+      "sha256": "8f461905d2f68a7bc068b8ac6628d846c316f5a0f70f2058f33beeeca7281cec"
+    },
+    {
+      "path": "IconPacks.Feather.dll",
+      "size": 695808,
+      "sha256": "6f167057ef71f6d661f58051147e4360dc63bad634f115c0fa1df0804f53b363"
+    },
+    {
+      "path": "IconPacks.Fluent.dll",
+      "size": 15195136,
+      "sha256": "1d3f1895b553d2af43283e6e2b2d7920970d21aa63905d908eb91cb87f61a421"
+    },
+    {
+      "path": "IconPacks.FontAwesome.dll",
+      "size": 9365504,
+      "sha256": "74e2c2faad7106984b6dad169d6e84a955db6f773aab1958b367ab50b464dcdb"
+    },
+    {
+      "path": "IconPacks.Gallery.deps.json",
+      "size": 15405,
+      "sha256": "46b9c70e74f777bd0d398cad68509351266cad6f39465a281604b841354d18b3"
+    },
+    {
+      "path": "IconPacks.Gallery.dll",
+      "size": 164352,
+      "sha256": "e5a16f2252abb4ce425f64a80b2b4f5fbde3ee4830075d17480fc212c47330b5"
+    },
+    {
+      "path": "IconPacks.Gallery.Localization.dll",
+      "size": 25088,
+      "sha256": "7460ddbd24172e57748d67605222eaf206f341d32751a5eb7ba579230c03ac0c"
+    },
+    {
+      "path": "IconPacks.Hero.dll",
+      "size": 1553408,
+      "sha256": "b055ac069c53cddb18b0da96c75698bd30e408692ac149471806ece709c5bd34"
+    },
+    {
+      "path": "IconPacks.Ionic.dll",
+      "size": 5149696,
+      "sha256": "b86a004671c96fbf009cfcc17be1bba1309cc81bf77a1bb6e9bb4abf494213d4"
+    },
+    {
+      "path": "IconPacks.Lucide.dll",
+      "size": 7257088,
+      "sha256": "155ba2da4ba67193255923ed7b96108c4df6b6bcb00c72ae29c7735ed289cb14"
+    },
+    {
+      "path": "IconPacks.Material.dll",
+      "size": 7251968,
+      "sha256": "66c065c10937b251a52cc44f3231b5888b60a9c211ad521e70fe0080225d31c2"
+    },
+    {
+      "path": "IconPacks.MaterialCommunity.dll",
+      "size": 10482176,
+      "sha256": "9ab06dacc1a9af594d2006686fc65344468672bf368018fffb13e5b11f7b36bc"
+    },
+    {
+      "path": "IconPacks.Remix.dll",
+      "size": 4355072,
+      "sha256": "f15daa7eb46d0c63506f9b935e97e92a9d920e11f087da0da5508a47e3a4f723"
+    },
+    {
+      "path": "IconPacks.Tabler.dll",
+      "size": 21649408,
+      "sha256": "d71fc93441cfa952ee4da0e6e70aea4d331509edd73fd3ca2eb94dfc165e6008"
+    },
+    {
+      "path": "IconPacks.Tags.dll",
+      "size": 1927680,
+      "sha256": "5fee976f3227668be2f08c1c7c37c464d39739a791221c276ab0d019ed415120"
+    },
+    {
+      "path": "icons/convert.svg",
+      "size": 611,
+      "sha256": "191ac1e3350d19cdff42e8f44957d7994e411df1f50b3e16bb1d35f1769e2854"
+    },
+    {
+      "path": "plugin.json",
+      "size": 3125,
+      "sha256": "4f52903f64507d6f4dd73d8774ee58f59fbb9e3164d62a1d9f990a0041f56b38"
+    },
+    {
+      "path": "README.md",
+      "size": 4124,
+      "sha256": "f676803d0d87c3ffec9b96441a5a89919be30f2226b1366b842f51181f773c6d"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 3907,
+      "sha256": "e6c40536630808cebee554b5070a336637726633df0ac36729bf0581455fbf33"
+    },
+    {
+      "path": "svg_union.dll",
+      "size": 1609216,
+      "sha256": "aaa791e0c54694cae1e6a9069b60ee27363b4fc0a4d3749c0deb09f42b1408bf"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "todo",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "icon.svg",
+      "size": 329,
+      "sha256": "19c8661a777d3aa86c86968696fc3065116a60016ed74e4551581ccb85eb6ca1"
+    },
+    {
+      "path": "plugin.json",
+      "size": 1774,
+      "sha256": "0dd43c19c42ddbe0968226bc2edf406a0154081c71908e09ecdf6509d38582c3"
+    },
+    {
+      "path": "README.md",
+      "size": 4213,
+      "sha256": "d9b96bff1dc49e86e44cbbd6cab8d6abf0a898c4ef472c5bebaf310b09461c0f"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 3959,
+      "sha256": "9234462bf428ba8a2a5aea8dc3ae4aeb8d32c2e0d8331301b201d6f205cb912b"
+    },
+    {
+      "path": "Todo.deps.json",
+      "size": 813,
+      "sha256": "fff6f88649dde86465bbbaf99307db7aec61c7c33551453f7d4ca916e69246fe"
+    },
+    {
+      "path": "Todo.dll",
+      "size": 182784,
+      "sha256": "1a12bdb7cbf4db7faafe3d2ea2ddee498b9482825ce235c5c67e759f9ad059ae"
+    },
+    {
+      "path": "Todo.Localization.dll",
+      "size": 43520,
+      "sha256": "2f7e3873bbb4d24d1ed44230916f76fd015655bc473c371084e6b78524f00728"
+    }
+  ]
+}

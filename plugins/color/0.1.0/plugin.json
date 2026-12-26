@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "color",
+  "name": "Color Picker",
+  "description": "Pick a pixel from the screen and copy its color, or convert between HEX, RGB and HSL and reuse recent colors in a panel",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Color.dll",
+  "entryType": "Color.ColorPlugin",
+  "tags": [
+    "Color",
+    "Picker",
+    "HEX",
+    "RGB",
+    "HSL"
+  ],
+  "locales": {
+    "zh": {
+      "name": "取色器",
+      "description": "从屏幕点选像素并复制色值，也能在面板里转换 HEX、RGB、HSL 和复用最近颜色",
+      "tags": [
+        "颜色",
+        "取色",
+        "HEX",
+        "RGB",
+        "HSL"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "pick",
+      "name": "Pick Color from Screen",
+      "description": "Hide the launcher, freeze the screen and show a magnifier with the pixel color and HEX beside the cursor; confirm with left click or Enter, cancel with right click or Esc",
+      "icon": "icons/pick.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "pick",
+          "color picker",
+          "eyedropper",
+          "screen color",
+          "hex"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "屏幕取色",
+          "description": "隐藏启动器并冻结屏幕，在鼠标旁放大显示像素色值与 HEX，左键或 Enter 确认复制，右键或 Esc 取消",
+          "keywords": [
+            "取色",
+            "吸管",
+            "取色器"
+          ]
+        }
+      }
+    },
+    {
+      "id": "palette",
+      "name": "Color Converter",
+      "description": "Open the color panel to convert HEX, RGB and HSL values, view and reuse recent colors, and choose the default copy format",
+      "icon": "icons/palette.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "palette",
+          "color",
+          "convert",
+          "hex",
+          "rgb"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "颜色转换",
+          "description": "打开颜色面板：转换 HEX、RGB、HSL 色值，查看并复用最近颜色，选择默认复制格式",
+          "keywords": [
+            "调色板",
+            "颜色转换",
+            "色值"
+          ]
+        }
+      }
+    }
+  ]
+}

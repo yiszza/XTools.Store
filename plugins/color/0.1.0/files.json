@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "color",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "Color.deps.json",
+      "size": 820,
+      "sha256": "35cde1d8a09d5977e622b5dfb9fc38adde8079dbe31e5a20fc9b8b776dbbcc8a"
+    },
+    {
+      "path": "Color.dll",
+      "size": 107520,
+      "sha256": "9205a1c40878b9dfc4ffc2f417cb56b9078955ba4d2090e2ce5c669e5933d5e7"
+    },
+    {
+      "path": "Color.Localization.dll",
+      "size": 23040,
+      "sha256": "78c7ebd0877def721bfcf174882c963de86ac7ad29caf925b74bd046b8da13ca"
+    },
+    {
+      "path": "icon.svg",
+      "size": 311,
+      "sha256": "8210444e012b52ea5275dbbf453458845c1d88fbde0b9f639fea69eef030eb78"
+    },
+    {
+      "path": "icons/palette.svg",
+      "size": 300,
+      "sha256": "cf78c5b182390cec35f99ff732038a8af3dc65fb7675349d73f27efffd1a83dc"
+    },
+    {
+      "path": "icons/pick.svg",
+      "size": 425,
+      "sha256": "822f43ecbd4feabb8c62705a5e875a16e0f1ea34f6fe171fb805df2cbee7d43d"
+    },
+    {
+      "path": "plugin.json",
+      "size": 2600,
+      "sha256": "79770e73ed5ca387a5484e747eede7467725706404bd39295622895f0ee07039"
+    },
+    {
+      "path": "README.md",
+      "size": 2536,
+      "sha256": "ba76d8c075453b9b7422ee192f8a7d35f72b50ce1ca038099de28743c9ceaa96"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 2392,
+      "sha256": "eed8d2a9876e89a2a2fdbafc70d270733091273cedaa310fde627ce70cbf844f"
+    }
+  ]
+}

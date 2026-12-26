@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "encode",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "Encode.deps.json",
+      "size": 827,
+      "sha256": "79cf6273f1eb3039294df14f0c8bfe6bdfd5374f9f78544b2d2cb64a00d33f92"
+    },
+    {
+      "path": "Encode.dll",
+      "size": 72192,
+      "sha256": "2a63d07274e356c45471b046f932c6fbde40ce833e68723375d4616d680775a5"
+    },
+    {
+      "path": "Encode.Localization.dll",
+      "size": 30208,
+      "sha256": "395209699f48b544fd5bf61bdb2bb28ba068d6726249dabc2018130167d9d147"
+    },
+    {
+      "path": "icon.svg",
+      "size": 417,
+      "sha256": "1c4a757de41cb5a2f6e91ca824cb718e041df7aa76858dc586f414e3b5299957"
+    },
+    {
+      "path": "plugin.json",
+      "size": 1785,
+      "sha256": "ad8ac0ab28acac8e63123225db16e237ebe35d3bafc4b332cf4edeaaf8f09213"
+    },
+    {
+      "path": "README.md",
+      "size": 2766,
+      "sha256": "7516a4fb43286f01e0cc52c0358234e4c6ebfdeb2b803e95fed4dc42743424b1"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 2601,
+      "sha256": "f05170e2d09527f06f6d87ab1c390ff044bd78af0b56fa70e37c729cf765241e"
+    }
+  ]
+}

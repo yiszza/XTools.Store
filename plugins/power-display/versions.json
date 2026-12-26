@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "power-display",
+  "versions": [
+    {
+      "id": "power-display",
+      "version": "0.1.0",
+      "name": "PowerDisplay Brightness",
+      "description": "Adjust external display brightness through the high-level Dxva2 brightness API with a VCP 0x10 fallback, linked sliders, quick steps and restore after wake",
+      "author": "XTools",
+      "tags": [
+        "Display",
+        "Brightness",
+        "DDC/CI"
+      ],
+      "locales": {
+        "zh": {
+          "name": "PowerDisplay 屏幕亮度",
+          "description": "调节外接显示器亮度：优先 Dxva2 高层亮度接口并回退 VCP 0x10，支持联动调节、快捷调亮调暗与唤醒后恢复上次亮度",
+          "tags": [
+            "显示器",
+            "亮度",
+            "DDC/CI"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 395,
+        "sha256": "36b3785c3b99da437222e8e98e89a80270a33bbc6435e35049bf7e9f1ad65a76"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 3135,
+          "sha256": "35f791b1a65055c485d2572b29e2b6be3d61483b9d4c8183cf87fbf4ebb7ff77"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3114,
+          "sha256": "5abc0a95ddfa29e26b7fc1d64f3c036e8718e82920ca0ef544b4827d53201829"
+        }
+      ],
+      "filesSha256": "97c140789d9fe48816b62fadb4e122b4f0973077545df04bc39a14af10536fab",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

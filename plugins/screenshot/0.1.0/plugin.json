@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "screenshot",
+  "name": "Screenshot Tools",
+  "description": "Capture and annotate the screen, stitch scrolling screenshots, recognize text, translate text or images, and capture OCR or translation; save and copy to the clipboard",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Screenshot.dll",
+  "entryType": "Screenshot.ScreenshotPlugin",
+  "tags": [
+    "Screenshot",
+    "OCR",
+    "Text Recognition",
+    "Long Screenshot",
+    "Translate"
+  ],
+  "locales": {
+    "zh": {
+      "name": "截图工具",
+      "description": "截取全屏、单击选窗或拖动框选，在蒙版内直接标注，支持滚动长截图、图片文字识别、文本/图片翻译与截图并识别/翻译（可切换 tiny / small / medium 模型，默认 tiny），保存并复制到剪贴板",
+      "tags": [
+        "截图",
+        "OCR",
+        "文字识别",
+        "长截图",
+        "翻译"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "capture",
+      "name": "Screenshot",
+      "description": "Click a window or drag to select a region, annotate in the overlay, then confirm to copy and save",
+      "icon": "icon.svg",
+      "returnType": "action",
+      "hotkey": "Ctrl+Alt+A",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "capture",
+          "screenshot",
+          "screen capture",
+          "region capture",
+          "snip"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "截图",
+          "description": "单击选中窗口或拖动框选区域，在蒙版内标注，确认后复制到剪贴板并保存",
+          "keywords": [
+            "截图",
+            "截屏",
+            "屏幕截图",
+            "区域截图",
+            "框选截图"
+          ]
+        }
+      }
+    },
+    {
+      "id": "quick",
+      "name": "Fullscreen Screenshot",
+      "description": "Capture the whole desktop into a scaled annotation overlay; confirm to copy to the clipboard and save",
+      "icon": "icons/quick.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "quickshot",
+          "snapshot",
+          "quick shot",
+          "fullscreen screenshot",
+          "instant screenshot"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "全屏截图",
+          "description": "立即截取整个桌面，创建缩放的标注蒙版，确认后置入剪贴板并保存",
+          "keywords": [
+            "全屏截图",
+            "立即截图",
+            "快速截图",
+            "一键截图",
+            "全屏"
+          ]
+        }
+      }
+    },
+    {
+      "id": "long",
+      "name": "Scrolling Screenshot",
+      "description": "Click a window to select its client area or drag to select a region, then scroll to stitch a long screenshot, annotate and copy",
+      "icon": "icons/long.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "longshot",
+          "scrollshot",
+          "scroll capture",
+          "long screenshot",
+          "scrolling screenshot"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "长截图",
+          "description": "单击选中窗口客户区或拖动框选区域，滚动页面自动拼接成长图，在缩放蒙版内标注并保存到剪贴板",
+          "keywords": [
+            "长截图",
+            "滚动截图",
+            "滚屏截图",
+            "长图",
+            "滚动截屏"
+          ]
+        }
+      }
+    },
+    {
+      "id": "recent",
+      "name": "Recent Screenshots",
+      "description": "List recently saved screenshots and open or reveal them directly",
+      "icon": "icons/recent.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "screenshots",
+          "recent screenshots",
+          "screenshot history",
+          "recent",
+          "history"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "最近截图",
+          "description": "列出最近保存的截图，可直接打开或定位文件",
+          "keywords": [
+            "最近截图",
+            "截图历史",
+            "截图记录",
+            "历史截图",
+            "最近"
+          ]
+        }
+      }
+    },
+    {
+      "id": "recognize",
+      "name": "Recognize Text",
+      "description": "Recognize text from an image or clipboard image and show editable text in the OCR panel; switch the recognition model (tiny by default), then copy or paste directly into the foreground window",
+      "icon": "icons/ocr.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text",
+          "image",
+          "file"
+        ],
+        "fileExtensions": [
+          "png",
+          "jpg",
+          "jpeg",
+          "bmp",
+          "gif",
+          "tif",
+          "tiff"
+        ],
+        "keywords": [
+          "ocr",
+          "recognize text",
+          "text recognition",
+          "extract text",
+          "image to text"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "文字识别",
+          "description": "识别已有图片或剪贴板图片中的文字，在识别面板中展示可编辑文字，可切换识别模型（默认 tiny），复制或直接粘贴到前台窗口",
+          "keywords": [
+            "文字识别",
+            "图片识别",
+            "识别图片",
+            "识别文字",
+            "提取文字"
+          ]
+        }
+      }
+    },
+    {
+      "id": "capture-ocr",
+      "name": "Capture & Recognize",
+      "description": "Hide the launcher, drag to select a screen region, recognize the selected text directly and show it in the OCR panel (tiny model by default, switchable); copy or paste into the foreground window",
+      "icon": "icons/capture-ocr.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "capture ocr",
+          "shot ocr",
+          "screenshot ocr",
+          "captureocr",
+          "ocr screenshot"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "截图并识别",
+          "description": "隐藏启动器后拖选屏幕区域，直接识别选区文字并在识别面板中展示（默认 tiny 模型，可切换），可复制或粘贴到前台窗口",
+          "keywords": [
+            "截图并识别",
+            "截图识别",
+            "截屏识别",
+            "截图文字识别",
+            "截屏转文字"
+          ]
+        }
+      }
+    },
+    {
+      "id": "translate",
+      "name": "Translate",
+      "description": "Translate text directly, or paste an image/image file to run OCR first and then translate it through 20 keyless direct providers; copy the result or paste it into the previous window",
+      "icon": "icons/translate.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text",
+          "image",
+          "file"
+        ],
+        "fileExtensions": [
+          "png",
+          "jpg",
+          "jpeg",
+          "bmp",
+          "gif",
+          "tif",
+          "tiff"
+        ],
+        "keywords": [
+          "translate",
+          "translation",
+          "translator",
+          "text translate",
+          "image translate"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "翻译",
+          "description": "输入或粘贴文本直接翻译，或粘贴图片/图片文件先识别文字再翻译；免密钥直连翻译池自动择优线路，实时显示译文，可复制或粘贴到前台窗口",
+          "keywords": [
+            "翻译",
+            "翻译文本",
+            "文本翻译",
+            "图片翻译",
+            "翻译图片"
+          ]
+        }
+      }
+    },
+    {
+      "id": "capture-translate",
+      "name": "Capture & Translate",
+      "description": "Select a screen region, capture it, run OCR on the selection and translate the recognized text in the translation panel; copy the result or paste it into the previous window",
+      "icon": "icons/capture-translate.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "capture translate",
+          "shot translate",
+          "screenshot translate",
+          "capturetranslate",
+          "translate screenshot"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "截图并翻译",
+          "description": "隐藏启动器后拖选屏幕区域，先完成截图，再识别选区文字并翻译，在翻译面板中展示结果（默认 tiny 模型，可切换），可复制或粘贴到前台窗口",
+          "keywords": [
+            "截图并翻译",
+            "截图翻译",
+            "截屏并翻译",
+            "截屏翻译",
+            "截图并译"
+          ]
+        }
+      }
+    }
+  ]
+}

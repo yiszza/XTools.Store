@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "todo",
+  "versions": [
+    {
+      "id": "todo",
+      "version": "0.1.0",
+      "name": "Todo & Reminders",
+      "description": "Quickly capture todo items and get reminded while XTools is running, with complete, snooze and restart catch-up",
+      "author": "XTools",
+      "tags": [
+        "Todo",
+        "Reminders",
+        "Tasks",
+        "Productivity"
+      ],
+      "locales": {
+        "zh": {
+          "name": "待办事项与提醒",
+          "description": "快速记下待办事项，在 XTools 常驻期间准时提醒，支持完成、稍后提醒和重启补提醒",
+          "tags": [
+            "待办",
+            "提醒",
+            "清单",
+            "效率"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 329,
+        "sha256": "19c8661a777d3aa86c86968696fc3065116a60016ed74e4551581ccb85eb6ca1"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 4213,
+          "sha256": "d9b96bff1dc49e86e44cbbd6cab8d6abf0a898c4ef472c5bebaf310b09461c0f"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3959,
+          "sha256": "9234462bf428ba8a2a5aea8dc3ae4aeb8d32c2e0d8331301b201d6f205cb912b"
+        }
+      ],
+      "filesSha256": "61bb686cce12aa50b765cefaac632255839f73cead03ab8be1c7531b27a2d7ba",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

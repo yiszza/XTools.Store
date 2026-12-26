@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "bookmarks",
+  "versions": [
+    {
+      "id": "bookmarks",
+      "version": "0.1.0",
+      "name": "Web Quick Open & Bookmarks",
+      "description": "Open saved sites with aliases or keywords and search your own shortcuts plus Chrome and Edge bookmarks",
+      "author": "XTools",
+      "tags": [
+        "Bookmarks",
+        "Links",
+        "Shortcuts",
+        "Search"
+      ],
+      "locales": {
+        "zh": {
+          "name": "网页快开与书签",
+          "description": "用别名或关键词直接打开已保存的网址，集中检索自建快捷网址和 Chrome、Edge 书签",
+          "tags": [
+            "书签",
+            "网址",
+            "快捷方式",
+            "搜索"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 281,
+        "sha256": "051f6c73d1600571e5c204f1fd1b27541adff644f7588ed8f83a6ab7081ba1c2"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 3458,
+          "sha256": "d7d661e54328e2f1741f60b176cde3698adf4e744b25256afe3829023ade1bc7"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3271,
+          "sha256": "71140dfec8129b109cf30f20000c7b3a43ee05bf4d4dc6821c5b08941b4c1c90"
+        }
+      ],
+      "filesSha256": "fbd63c6bb8f9543f860a348a930e2880e0fff2a229f53ca7733927748d24fc37",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

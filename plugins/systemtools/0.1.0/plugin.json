@@ -1,0 +1,1195 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "systemtools",
+  "name": "System Tools",
+  "description": "Quick access to common Windows commands: power, recycle bin, admin tools, disk space, system summary, network, terminals",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "SystemTools.dll",
+  "entryType": "SystemTools.SystemToolsPlugin",
+  "tags": [
+    "System",
+    "Tools"
+  ],
+  "locales": {
+    "zh": {
+      "name": "系统工具",
+      "description": "电源、回收站、管理工具、磁盘空间、系统概览、网络、终端等常用 Windows 系统命令的快捷入口",
+      "tags": [
+        "系统",
+        "工具"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "lock",
+      "name": "Lock computer",
+      "description": "Lock the current Windows session immediately",
+      "icon": "icons/lock.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "lock",
+          "lock screen",
+          "lock computer"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "锁定电脑",
+          "description": "立即锁定当前 Windows 会话",
+          "keywords": [
+            "锁定",
+            "锁屏",
+            "锁定电脑"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "description": "Ask for confirmation, then put the computer to sleep",
+      "icon": "icons/sleep.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "sleep",
+          "hibernate",
+          "suspend"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "睡眠",
+          "description": "确认后让电脑进入睡眠状态",
+          "keywords": [
+            "睡眠",
+            "休眠"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shutdown",
+      "name": "Shut down",
+      "description": "Ask for confirmation, then shut the computer down immediately",
+      "icon": "icons/shutdown.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "shutdown",
+          "shut down",
+          "power off"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "关机",
+          "description": "确认后立即关闭电脑",
+          "keywords": [
+            "关机",
+            "关闭电脑"
+          ]
+        }
+      }
+    },
+    {
+      "id": "restart",
+      "name": "Restart",
+      "description": "Ask for confirmation, then restart the computer immediately",
+      "icon": "icons/restart.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "restart",
+          "reboot",
+          "reset"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "重启",
+          "description": "确认后立即重启电脑",
+          "keywords": [
+            "重启",
+            "重新启动"
+          ]
+        }
+      }
+    },
+    {
+      "id": "power-options",
+      "name": "Open Power Options",
+      "description": "Choose a power plan and sleep/screen-off timers (powercfg.cpl)",
+      "icon": "icons/power.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "power options",
+          "powercfg",
+          "power plan",
+          "sleep settings"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开电源选项",
+          "description": "选择电源计划与睡眠、屏幕关闭时间（powercfg.cpl）",
+          "keywords": [
+            "电源选项",
+            "电源计划",
+            "睡眠设置"
+          ]
+        }
+      }
+    },
+    {
+      "id": "empty-recycle",
+      "name": "Empty recycle bin",
+      "description": "Ask for confirmation, then empty the recycle bin without progress UI",
+      "icon": "icons/trash.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "recycle",
+          "recycle bin",
+          "empty recycle bin"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "清空回收站",
+          "description": "确认后不显示进度地清空回收站",
+          "keywords": [
+            "清空回收站",
+            "回收站",
+            "清空垃圾"
+          ]
+        }
+      }
+    },
+    {
+      "id": "open-recycle",
+      "name": "Open recycle bin",
+      "description": "Open the recycle bin in File Explorer",
+      "icon": "icons/recyclebin.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "recycle bin",
+          "open recycle bin",
+          "trash"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开回收站",
+          "description": "在资源管理器中打开回收站",
+          "keywords": [
+            "打开回收站",
+            "回收站",
+            "垃圾桶"
+          ]
+        }
+      }
+    },
+    {
+      "id": "open-settings",
+      "name": "Open Windows Settings",
+      "description": "Launch the Windows Settings app",
+      "icon": "icons/settings.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "windows settings",
+          "settings",
+          "system settings"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开 Windows 设置",
+          "description": "启动系统设置应用",
+          "keywords": [
+            "windows设置",
+            "系统设置"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sys-pages",
+      "name": "Settings pages",
+      "description": "Common ms-settings pages: display, sound, network, power, update",
+      "icon": "icons/sys-pages-alt.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "settings pages",
+          "ms-settings",
+          "system settings"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "系统设置页面",
+          "description": "显示、声音、蓝牙、网络、电源、卸载应用、更新等常用设置页",
+          "keywords": [
+            "设置页面"
+          ]
+        }
+      }
+    },
+    {
+      "id": "control-panel",
+      "name": "Open Control Panel",
+      "description": "Open the classic Control Panel",
+      "icon": "icons/control.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "control panel",
+          "cpl"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开控制面板",
+          "description": "打开经典控制面板",
+          "keywords": [
+            "控制面板"
+          ]
+        }
+      }
+    },
+    {
+      "id": "appwiz",
+      "name": "Programs and Features",
+      "description": "View, repair, or uninstall installed programs (appwiz.cpl)",
+      "icon": "icons/appwiz-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "programs and features",
+          "appwiz",
+          "uninstall programs"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "程序和功能",
+          "description": "查看、修复或卸载已安装的程序（appwiz.cpl）",
+          "keywords": [
+            "程序和功能",
+            "卸载程序",
+            "已安装程序"
+          ]
+        }
+      }
+    },
+    {
+      "id": "date-time",
+      "name": "Date and Time",
+      "description": "Adjust the time zone, clock, and automatic sync (timedate.cpl)",
+      "icon": "icons/calendar.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "date and time",
+          "timedate",
+          "time zone",
+          "clock"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "日期和时间",
+          "description": "调整时区、系统时间与自动同步（timedate.cpl）",
+          "keywords": [
+            "日期和时间",
+            "时区",
+            "对时"
+          ]
+        }
+      }
+    },
+    {
+      "id": "task-manager",
+      "name": "Open Task Manager",
+      "description": "View processes and resource usage",
+      "icon": "icons/taskmgr.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "task manager",
+          "taskmgr",
+          "processes"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开任务管理器",
+          "description": "查看进程与资源占用",
+          "keywords": [
+            "任务管理器",
+            "进程"
+          ]
+        }
+      }
+    },
+    {
+      "id": "services",
+      "name": "Open Services",
+      "description": "View and manage Windows services",
+      "icon": "icons/services.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "services",
+          "service manager",
+          "services.msc"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开服务管理",
+          "description": "查看和管理 Windows 服务",
+          "keywords": [
+            "服务",
+            "服务管理"
+          ]
+        }
+      }
+    },
+    {
+      "id": "device-manager",
+      "name": "Open Device Manager",
+      "description": "View and manage hardware devices",
+      "icon": "icons/device.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "device manager",
+          "devmgmt",
+          "hardware"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开设备管理器",
+          "description": "查看和管理硬件设备",
+          "keywords": [
+            "设备管理器",
+            "硬件"
+          ]
+        }
+      }
+    },
+    {
+      "id": "env-vars",
+      "name": "Edit environment variables",
+      "description": "Open the system environment variables editor",
+      "icon": "icons/env.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "environment variables",
+          "path",
+          "env"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "编辑环境变量",
+          "description": "打开系统环境变量编辑窗口",
+          "keywords": [
+            "环境变量"
+          ]
+        }
+      }
+    },
+    {
+      "id": "registry",
+      "name": "Open Registry Editor",
+      "description": "Launch regedit to view and edit the registry",
+      "icon": "icons/registry.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "registry",
+          "regedit"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开注册表编辑器",
+          "description": "启动 regedit 查看和编辑注册表",
+          "keywords": [
+            "注册表"
+          ]
+        }
+      }
+    },
+    {
+      "id": "event-viewer",
+      "name": "Open Event Viewer",
+      "description": "View system and application logs",
+      "icon": "icons/log.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "event viewer",
+          "eventvwr",
+          "logs"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开事件查看器",
+          "description": "查看系统与应用日志",
+          "keywords": [
+            "事件查看器",
+            "日志"
+          ]
+        }
+      }
+    },
+    {
+      "id": "resource-monitor",
+      "name": "Open Resource Monitor",
+      "description": "View live CPU, memory, disk, and network usage",
+      "icon": "icons/gauge.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "resource monitor",
+          "resmon"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开资源监视器",
+          "description": "查看 CPU、内存、磁盘与网络实时占用",
+          "keywords": [
+            "资源监视器"
+          ]
+        }
+      }
+    },
+    {
+      "id": "perf-monitor",
+      "name": "Open Performance Monitor",
+      "description": "Launch perfmon to view performance counters",
+      "icon": "icons/perf-monitor-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "performance monitor",
+          "perfmon"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开性能监视器",
+          "description": "启动 perfmon 查看性能计数器",
+          "keywords": [
+            "性能监视器"
+          ]
+        }
+      }
+    },
+    {
+      "id": "task-scheduler",
+      "name": "Task Scheduler",
+      "description": "View and manage scheduled tasks (taskschd.msc)",
+      "icon": "icons/schedule.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "task scheduler",
+          "taskschd",
+          "scheduled tasks"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "任务计划程序",
+          "description": "查看和管理定时任务（taskschd.msc）",
+          "keywords": [
+            "任务计划程序",
+            "计划任务",
+            "定时任务"
+          ]
+        }
+      }
+    },
+    {
+      "id": "msconfig",
+      "name": "System Configuration",
+      "description": "Adjust startup items, boot options, and services (msconfig)",
+      "icon": "icons/msconfig-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "system configuration",
+          "msconfig",
+          "startup"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "系统配置",
+          "description": "调整启动项、引导参数与服务（msconfig）",
+          "keywords": [
+            "系统配置",
+            "启动项",
+            "引导"
+          ]
+        }
+      }
+    },
+    {
+      "id": "startup-folder",
+      "name": "Open Startup Folder",
+      "description": "Open the current user's startup folder; shortcuts placed here launch at sign-in",
+      "icon": "icons/folder.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "startup folder",
+          "shell:startup",
+          "startup"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开启动文件夹",
+          "description": "打开当前用户的启动目录，放入快捷方式即可开机启动",
+          "keywords": [
+            "启动文件夹",
+            "开机启动",
+            "自启动"
+          ]
+        }
+      }
+    },
+    {
+      "id": "disk-management",
+      "name": "Open Disk Management",
+      "description": "View partitions and disk space",
+      "icon": "icons/disk.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "disk management",
+          "diskmgmt",
+          "partitions"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开磁盘管理",
+          "description": "查看分区与磁盘空间",
+          "keywords": [
+            "磁盘管理",
+            "分区"
+          ]
+        }
+      }
+    },
+    {
+      "id": "disk-cleanup",
+      "name": "Open Disk Cleanup",
+      "description": "Launch cleanmgr to clean system junk",
+      "icon": "icons/broom.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "disk cleanup",
+          "cleanmgr"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开磁盘清理",
+          "description": "启动 cleanmgr 清理系统垃圾",
+          "keywords": [
+            "磁盘清理",
+            "清理垃圾"
+          ]
+        }
+      }
+    },
+    {
+      "id": "open-temp",
+      "name": "Open temp folder",
+      "description": "Open the current user's %TEMP% directory",
+      "icon": "icons/open-temp-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "temp",
+          "temporary folder",
+          "%temp%"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开临时文件夹",
+          "description": "打开当前用户的 %TEMP% 目录",
+          "keywords": [
+            "临时文件夹"
+          ]
+        }
+      }
+    },
+    {
+      "id": "open-hosts",
+      "name": "Open hosts file",
+      "description": "Reveal the system hosts file in File Explorer",
+      "icon": "icons/hosts.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "hosts",
+          "hosts file",
+          "dns"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开 hosts 文件",
+          "description": "在资源管理器中定位系统 hosts 文件",
+          "keywords": [
+            "hosts文件",
+            "域名解析"
+          ]
+        }
+      }
+    },
+    {
+      "id": "network-connections",
+      "name": "Open network connections",
+      "description": "View and manage network adapters (ncpa.cpl)",
+      "icon": "icons/lan.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "network connections",
+          "ncpa",
+          "adapters"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开网络连接",
+          "description": "查看和管理网络适配器（ncpa.cpl）",
+          "keywords": [
+            "网络连接",
+            "适配器"
+          ]
+        }
+      }
+    },
+    {
+      "id": "flush-dns",
+      "name": "Flush DNS cache",
+      "description": "Run ipconfig /flushdns to clear the local DNS cache",
+      "icon": "icons/dns.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "flush dns",
+          "ipconfig /flushdns",
+          "dns cache"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "刷新 DNS 缓存",
+          "description": "执行 ipconfig /flushdns 清除本机 DNS 缓存",
+          "keywords": [
+            "刷新dns",
+            "清空dns",
+            "dns缓存"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ip",
+      "name": "Local IP",
+      "description": "Show the machine name and local IPv4 addresses; select one to copy",
+      "icon": "icons/network.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "ip",
+          "ip address",
+          "local ip",
+          "hostname"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "本机 IP",
+          "description": "查看计算机名与本机 IPv4 地址，选中即可复制",
+          "keywords": [
+            "ip地址",
+            "本机ip",
+            "查看ip",
+            "计算机名"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mac",
+      "name": "Adapter MAC address",
+      "description": "Show MAC addresses of active adapters; select one to copy",
+      "icon": "icons/mac-alt.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "mac",
+          "mac address",
+          "physical address"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "网卡 MAC 地址",
+          "description": "查看活动网卡的 MAC 地址，选中即可复制",
+          "keywords": [
+            "mac地址",
+            "物理地址"
+          ]
+        }
+      }
+    },
+    {
+      "id": "disks",
+      "name": "Disk Space",
+      "description": "List used, total, and free space for each drive; select one to open it",
+      "icon": "icons/disks-alt.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "disk space",
+          "drives",
+          "free space",
+          "storage"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "磁盘空间",
+          "description": "列出各磁盘的已用、总容量与可用空间，选中即打开",
+          "keywords": [
+            "磁盘空间",
+            "剩余空间",
+            "可用空间",
+            "分区"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sys-summary",
+      "name": "System Summary",
+      "description": "Show OS version, uptime, physical memory, processors, and machine name; select one to copy",
+      "icon": "icons/info.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "system summary",
+          "uptime",
+          "memory",
+          "system info",
+          "system version"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "系统概览",
+          "description": "查看系统版本、开机时长、物理内存、处理器与计算机名，选中即复制",
+          "keywords": [
+            "系统概览",
+            "开机时长",
+            "内存",
+            "系统版本"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sysinfo",
+      "name": "Open System Information",
+      "description": "Launch msinfo32 for a hardware and software summary",
+      "icon": "icons/sysinfo-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "system information",
+          "msinfo32",
+          "msinfo"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开系统信息",
+          "description": "启动 msinfo32 查看软硬件配置摘要",
+          "keywords": [
+            "系统信息",
+            "配置摘要"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dxdiag",
+      "name": "Open DirectX Diagnostic",
+      "description": "Launch dxdiag to view GPU and audio details",
+      "icon": "icons/dxdiag-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "dxdiag",
+          "directx",
+          "gpu info"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开 DirectX 诊断",
+          "description": "启动 dxdiag 查看显卡与声卡信息",
+          "keywords": [
+            "显卡信息",
+            "诊断工具"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cmd",
+      "name": "Open Command Prompt",
+      "description": "Start cmd in the user profile directory",
+      "icon": "icons/terminal.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "cmd",
+          "command prompt",
+          "command line"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开命令提示符",
+          "description": "在用户目录启动 cmd",
+          "keywords": [
+            "命令提示符",
+            "终端"
+          ]
+        }
+      }
+    },
+    {
+      "id": "powershell",
+      "name": "Open PowerShell",
+      "description": "Start PowerShell in the user profile directory",
+      "icon": "icons/powershell-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "powershell",
+          "pwsh",
+          "command line"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开 PowerShell",
+          "description": "在用户目录启动 PowerShell",
+          "keywords": [
+            "命令行"
+          ]
+        }
+      }
+    },
+    {
+      "id": "terminal",
+      "name": "Open Windows Terminal",
+      "description": "Start Windows Terminal (must be installed)",
+      "icon": "icons/terminal-alt.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "terminal",
+          "windows terminal"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开 Windows 终端",
+          "description": "启动 Windows Terminal（需已安装）",
+          "keywords": [
+            "终端"
+          ]
+        }
+      }
+    },
+    {
+      "id": "notepad",
+      "name": "Open Notepad",
+      "description": "Launch Notepad",
+      "icon": "icons/notepad.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "notepad",
+          "text editor"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开记事本",
+          "description": "启动记事本",
+          "keywords": [
+            "记事本",
+            "文本编辑"
+          ]
+        }
+      }
+    },
+    {
+      "id": "calc",
+      "name": "Open Calculator",
+      "description": "Launch the Windows Calculator",
+      "icon": "icons/calc.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "calculator",
+          "calc"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开计算器",
+          "description": "启动 Windows 计算器",
+          "keywords": [
+            "计算器"
+          ]
+        }
+      }
+    },
+    {
+      "id": "snip",
+      "name": "Screenshot",
+      "description": "Start the system snipping tool for a screen clip",
+      "icon": "icons/snip.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "screenshot",
+          "snip",
+          "snipping",
+          "screen clip"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "截图",
+          "description": "唤起系统截图工具进行框选截图",
+          "keywords": [
+            "截图",
+            "截屏"
+          ]
+        }
+      }
+    },
+    {
+      "id": "volume-mixer",
+      "name": "Open Volume Mixer",
+      "description": "Adjust per-app volume individually",
+      "icon": "icons/volume.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "volume mixer",
+          "volume",
+          "audio mixer"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "打开音量合成器",
+          "description": "分别调节各应用的音量",
+          "keywords": [
+            "音量合成器",
+            "音量"
+          ]
+        }
+      }
+    },
+    {
+      "id": "restart-explorer",
+      "name": "Restart Explorer",
+      "description": "Ask for confirmation, then kill and restart explorer.exe when the desktop hangs",
+      "icon": "icons/explorer.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "restart explorer",
+          "explorer",
+          "restart"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "重启资源管理器",
+          "description": "确认后结束并重新启动 explorer.exe，桌面卡死时使用",
+          "keywords": [
+            "重启资源管理器",
+            "重启explorer"
+          ]
+        }
+      }
+    }
+  ]
+}

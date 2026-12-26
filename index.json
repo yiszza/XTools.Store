@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "plugins": [
+    {
+      "id": "bookmarks",
+      "version": "0.1.0",
+      "name": "Web Quick Open & Bookmarks",
+      "description": "Open saved sites with aliases or keywords and search your own shortcuts plus Chrome and Edge bookmarks",
+      "author": "XTools",
+      "tags": [
+        "Bookmarks",
+        "Links",
+        "Shortcuts",
+        "Search"
+      ],
+      "locales": {
+        "zh": {
+          "name": "网页快开与书签",
+          "description": "用别名或关键词直接打开已保存的网址，集中检索自建快捷网址和 Chrome、Edge 书签",
+          "tags": [
+            "书签",
+            "网址",
+            "快捷方式",
+            "搜索"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 281,
+        "sha256": "051f6c73d1600571e5c204f1fd1b27541adff644f7588ed8f83a6ab7081ba1c2"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 3458,
+          "sha256": "d7d661e54328e2f1741f60b176cde3698adf4e744b25256afe3829023ade1bc7"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3271,
+          "sha256": "71140dfec8129b109cf30f20000c7b3a43ee05bf4d4dc6821c5b08941b4c1c90"
+        }
+      ],
+      "filesSha256": "fbd63c6bb8f9543f860a348a930e2880e0fff2a229f53ca7733927748d24fc37",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "58656fe9a4072b9e568a8da6eaab5fab1228a59f9d2e1e8da1f67d1f6ccb6182"
+    },
+    {
+      "id": "color",
+      "version": "0.1.0",
+      "name": "Color Picker",
+      "description": "Pick a pixel from the screen and copy its color, or convert between HEX, RGB and HSL and reuse recent colors in a panel",
+      "author": "XTools",
+      "tags": [
+        "Color",
+        "Picker",
+        "HEX",
+        "RGB",
+        "HSL"
+      ],
+      "locales": {
+        "zh": {
+          "name": "取色器",
+          "description": "从屏幕点选像素并复制色值，也能在面板里转换 HEX、RGB、HSL 和复用最近颜色",
+          "tags": [
+            "颜色",
+            "取色",
+            "HEX",
+            "RGB",
+            "HSL"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 311,
+        "sha256": "8210444e012b52ea5275dbbf453458845c1d88fbde0b9f639fea69eef030eb78"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2536,
+          "sha256": "ba76d8c075453b9b7422ee192f8a7d35f72b50ce1ca038099de28743c9ceaa96"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2392,
+          "sha256": "eed8d2a9876e89a2a2fdbafc70d270733091273cedaa310fde627ce70cbf844f"
+        }
+      ],
+      "filesSha256": "d7b2ac52544733647d6e656d7536ead34bfd2173b762549741a2a6198685dfc6",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "9dcf3147e9bee3bd834561c4cffa73a59810f343ab3ea8f94f6c20adc34863b7"
+    },
+    {
+      "id": "encode",
+      "version": "0.1.0",
+      "name": "Encoding Converter",
+      "description": "Convert text locally between Base64, URL, HEX and Unicode escapes in both directions with common character sets",
+      "author": "XTools",
+      "tags": [
+        "Encode",
+        "Decode",
+        "Base64",
+        "URL",
+        "HEX"
+      ],
+      "locales": {
+        "zh": {
+          "name": "编码转换工具",
+          "description": "在本地完成文本与 Base64、URL、HEX、Unicode 转义之间的双向转换，支持常用字符集",
+          "tags": [
+            "编码",
+            "解码",
+            "Base64",
+            "URL",
+            "HEX"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 417,
+        "sha256": "1c4a757de41cb5a2f6e91ca824cb718e041df7aa76858dc586f414e3b5299957"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2766,
+          "sha256": "7516a4fb43286f01e0cc52c0358234e4c6ebfdeb2b803e95fed4dc42743424b1"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2601,
+          "sha256": "f05170e2d09527f06f6d87ab1c390ff044bd78af0b56fa70e37c729cf765241e"
+        }
+      ],
+      "filesSha256": "58363d48ed75ed3a8990047b49bfb7fcf82c34614168e2dcb12c588c862b9c9d",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "43e5bca3be05b39f1bd397c7b5226edaebdf5d6a7b3de2a2c5f3292e08ab5227"
+    },
+    {
+      "id": "file-index",
+      "version": "0.1.0",
+      "name": "File Search",
+      "description": "Find files by filename using the local NTFS full-disk index (MFT/USN); query the local Pulse index service first, or build the index with elevation when it is unavailable",
+      "author": "XTools",
+      "tags": [
+        "Files",
+        "Search",
+        "Index"
+      ],
+      "locales": {
+        "zh": {
+          "name": "文件搜索",
+          "description": "基于 NTFS 全盘索引（MFT/USN）查找文件：优先查询本机 Pulse 索引服务，没有索引服务时可提权建立索引",
+          "tags": [
+            "文件",
+            "搜索",
+            "索引"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 382,
+        "sha256": "a61c2b2115b25aec3e6d697eda389d9b486a38893c2651641b263e8420ab3c97"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 3160,
+          "sha256": "9a39632d4d526f4fae386fc8d22970efb065eb95f61d073c3c2e3c39a1fa7d3d"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3022,
+          "sha256": "f55f86aa382e4c3d6e20e651607840f1114cf926b98be5291e6422a00f60fa18"
+        }
+      ],
+      "filesSha256": "ef6ed5ca3b23683e7944f061a83e389e87be2b288afcf3e4fa5ffe0a6d38b916",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "1612b7d58f5b7a594b40ada5ecbdd9444dfbc1afa50fa78573a13f339ac32e33"
+    },
+    {
+      "id": "iconpacks-gallery",
+      "version": "0.1.0",
+      "name": "IconPacks.Gallery",
+      "description": "Browse and search 37,000+ IconPacks icons and export SVG or Path data, or convert SVG files to single-color union Path data via svg_union (original colors are not preserved)",
+      "author": "XTools",
+      "tags": [
+        "icon",
+        "icons",
+        "gallery",
+        "svg",
+        "iconpacks"
+      ],
+      "locales": {
+        "zh": {
+          "name": "图标库画廊",
+          "description": "浏览并搜索 IconPacks 图标并导出 SVG 或 Path；支持将输入的 SVG 文件通过 svg_union 转换为单条单色 Path 路径数据（不保留原始颜色）",
+          "tags": [
+            "图标",
+            "icon",
+            "icons",
+            "画廊",
+            "svg"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 469,
+        "sha256": "8f461905d2f68a7bc068b8ac6628d846c316f5a0f70f2058f33beeeca7281cec"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 4124,
+          "sha256": "f676803d0d87c3ffec9b96441a5a89919be30f2226b1366b842f51181f773c6d"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3907,
+          "sha256": "e6c40536630808cebee554b5070a336637726633df0ac36729bf0581455fbf33"
+        }
+      ],
+      "filesSha256": "e9c2e23460609f7e07439e9b853d91528bc92de25a9d32d9388c2eb055a3c3e9",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "1985703d40d5219db20e8f2a4fb87d5cb4cc0707f20562f541104da7bd75afdb"
+    },
+    {
+      "id": "json-editor",
+      "version": "0.1.0",
+      "name": "JSON Editor",
+      "description": "Paste JSON to validate it instantly, locate errors, format, minify, browse the tree, and copy the result",
+      "author": "XTools",
+      "tags": [
+        "JSON",
+        "Formatter",
+        "Editor"
+      ],
+      "locales": {
+        "zh": {
+          "name": "JSON 编辑器",
+          "description": "粘贴 JSON，立即看到是否合法，能定位错误、格式化、压缩、浏览树并复制结果",
+          "tags": [
+            "JSON",
+            "格式化",
+            "编辑器"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 476,
+        "sha256": "8b42da6dd95d99c5b5589393eccfd675e1ac05f38372a06009cc8a6b8c3e8df7"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2194,
+          "sha256": "3bbb0e8a59ad9ba3527ca95958563b7e6f38552d3d71070d56e39915b88d9a1b"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2146,
+          "sha256": "634f1c91b1e6d35f324b871675a8e6e98ad4a21fc24294738cf2512e75e15d3a"
+        }
+      ],
+      "filesSha256": "23976c668fc4843ff91649b74c4e709e3abff5513a17d2b3ea41398d4866c1f1",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "a31a0aa53af80c478d1be82e6a199a638ec5ff0111210292535e561a79f045c8"
+    },
+    {
+      "id": "power-display",
+      "version": "0.1.0",
+      "name": "PowerDisplay Brightness",
+      "description": "Adjust external display brightness through the high-level Dxva2 brightness API with a VCP 0x10 fallback, linked sliders, quick steps and restore after wake",
+      "author": "XTools",
+      "tags": [
+        "Display",
+        "Brightness",
+        "DDC/CI"
+      ],
+      "locales": {
+        "zh": {
+          "name": "PowerDisplay 屏幕亮度",
+          "description": "调节外接显示器亮度：优先 Dxva2 高层亮度接口并回退 VCP 0x10，支持联动调节、快捷调亮调暗与唤醒后恢复上次亮度",
+          "tags": [
+            "显示器",
+            "亮度",
+            "DDC/CI"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 395,
+        "sha256": "36b3785c3b99da437222e8e98e89a80270a33bbc6435e35049bf7e9f1ad65a76"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 3135,
+          "sha256": "35f791b1a65055c485d2572b29e2b6be3d61483b9d4c8183cf87fbf4ebb7ff77"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3114,
+          "sha256": "5abc0a95ddfa29e26b7fc1d64f3c036e8718e82920ca0ef544b4827d53201829"
+        }
+      ],
+      "filesSha256": "97c140789d9fe48816b62fadb4e122b4f0973077545df04bc39a14af10536fab",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "ce30a20654842c03bf0dbb64c246de1a9d31bef750df422b75a65aaba644920c"
+    },
+    {
+      "id": "screenshot",
+      "version": "0.1.0",
+      "name": "Screenshot Tools",
+      "description": "Capture and annotate the screen, stitch scrolling screenshots, recognize text, translate text or images, and capture OCR or translation; save and copy to the clipboard",
+      "author": "XTools",
+      "tags": [
+        "Screenshot",
+        "OCR",
+        "Text Recognition",
+        "Long Screenshot",
+        "Translate"
+      ],
+      "locales": {
+        "zh": {
+          "name": "截图工具",
+          "description": "截取全屏、单击选窗或拖动框选，在蒙版内直接标注，支持滚动长截图、图片文字识别、文本/图片翻译与截图并识别/翻译（可切换 tiny / small / medium 模型，默认 tiny），保存并复制到剪贴板",
+          "tags": [
+            "截图",
+            "OCR",
+            "文字识别",
+            "长截图",
+            "翻译"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 407,
+        "sha256": "b21dc7492279e0c2bb0a3f3fd37920d30b6f88a1ad0797d21ad32d5604e16112"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 5620,
+          "sha256": "081b1c6fc69b963458fac617403e7750d9ea6f0cbf85581ee00e49f0da1937b9"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 5178,
+          "sha256": "537f4e730af278e8269635c8a3c2ba6f215dc2c2179b1372bc8c580960f89d4c"
+        }
+      ],
+      "filesSha256": "ba5f1bf8658fd4c7e17424dc7b76d0b37f6f868644e704758d8ca9adda199996",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "79d37609337c29a8e38161f45a1e8f95729ef5a21543fa5eebe99694e831787a"
+    },
+    {
+      "id": "systemtools",
+      "version": "0.1.0",
+      "name": "System Tools",
+      "description": "Quick access to common Windows commands: power, recycle bin, admin tools, disk space, system summary, network, terminals",
+      "author": "XTools",
+      "tags": [
+        "System",
+        "Tools"
+      ],
+      "locales": {
+        "zh": {
+          "name": "系统工具",
+          "description": "电源、回收站、管理工具、磁盘空间、系统概览、网络、终端等常用 Windows 系统命令的快捷入口",
+          "tags": [
+            "系统",
+            "工具"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "results"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 395,
+        "sha256": "89a05211fea920bf9b273316ea0bcf3a78d818c73477159b8c175d3b8dad32ad"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 5526,
+          "sha256": "4a57a356ec0822357b8581dd52e6f6e5bc6539da27c634899153f59ac615b4ac"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 5385,
+          "sha256": "40246edaab96fcf5cef002798c1174fea6ac18ec9a552483b10635c86060baff"
+        }
+      ],
+      "filesSha256": "b7f7cd2f0a36156cca4d752942ecb2b34867a32555cf75e77de9cfd23ec91509",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "8f4ecc46f25bdf6d5151d9596c7a03acc44dfd77e072e36cf126836f8d86f5fa"
+    },
+    {
+      "id": "timestamp",
+      "version": "0.1.0",
+      "name": "Timestamp Tools",
+      "description": "Convert between Unix timestamps and local date-time values",
+      "author": "XTools",
+      "tags": [
+        "Time",
+        "Convert"
+      ],
+      "locales": {
+        "zh": {
+          "name": "时间戳工具",
+          "description": "在 Unix 时间戳与本地日期时间之间互相转换",
+          "tags": [
+            "时间",
+            "转换"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "results"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 374,
+        "sha256": "92fe162bcd5ecd31e8abbe89c2071cae329cd256330321dfff388fc9569387ce"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2665,
+          "sha256": "60caa9c669156c40aec2ee434cab719d3b42e0f90817c170963e71103a824427"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2516,
+          "sha256": "59c92502bd19d1fa96f17a5320cf8703bc1308f64e87d780a6af7fda071f3a6c"
+        }
+      ],
+      "filesSha256": "b3b256e9813e99472f27cb53afc8d8ea599e6d534edd729b98d3764aa8f06069",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "6d8ae57577a7b088692ab3a9e82638452b5ad9d6c1f78c24bff0abaa75baba2c"
+    },
+    {
+      "id": "todo",
+      "version": "0.1.0",
+      "name": "Todo & Reminders",
+      "description": "Quickly capture todo items and get reminded while XTools is running, with complete, snooze and restart catch-up",
+      "author": "XTools",
+      "tags": [
+        "Todo",
+        "Reminders",
+        "Tasks",
+        "Productivity"
+      ],
+      "locales": {
+        "zh": {
+          "name": "待办事项与提醒",
+          "description": "快速记下待办事项，在 XTools 常驻期间准时提醒，支持完成、稍后提醒和重启补提醒",
+          "tags": [
+            "待办",
+            "提醒",
+            "清单",
+            "效率"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 329,
+        "sha256": "19c8661a777d3aa86c86968696fc3065116a60016ed74e4551581ccb85eb6ca1"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 4213,
+          "sha256": "d9b96bff1dc49e86e44cbbd6cab8d6abf0a898c4ef472c5bebaf310b09461c0f"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 3959,
+          "sha256": "9234462bf428ba8a2a5aea8dc3ae4aeb8d32c2e0d8331301b201d6f205cb912b"
+        }
+      ],
+      "filesSha256": "61bb686cce12aa50b765cefaac632255839f73cead03ab8be1c7531b27a2d7ba",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release",
+      "versionsSha256": "f04bf971f56afcfae98a86f50de1bcc3f5677eeda836ad57e2bc897164c8aad5"
+    }
+  ]
+}

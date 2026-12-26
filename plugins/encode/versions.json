@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "encode",
+  "versions": [
+    {
+      "id": "encode",
+      "version": "0.1.0",
+      "name": "Encoding Converter",
+      "description": "Convert text locally between Base64, URL, HEX and Unicode escapes in both directions with common character sets",
+      "author": "XTools",
+      "tags": [
+        "Encode",
+        "Decode",
+        "Base64",
+        "URL",
+        "HEX"
+      ],
+      "locales": {
+        "zh": {
+          "name": "编码转换工具",
+          "description": "在本地完成文本与 Base64、URL、HEX、Unicode 转义之间的双向转换，支持常用字符集",
+          "tags": [
+            "编码",
+            "解码",
+            "Base64",
+            "URL",
+            "HEX"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 417,
+        "sha256": "1c4a757de41cb5a2f6e91ca824cb718e041df7aa76858dc586f414e3b5299957"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 2766,
+          "sha256": "7516a4fb43286f01e0cc52c0358234e4c6ebfdeb2b803e95fed4dc42743424b1"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 2601,
+          "sha256": "f05170e2d09527f06f6d87ab1c390ff044bd78af0b56fa70e37c729cf765241e"
+        }
+      ],
+      "filesSha256": "58363d48ed75ed3a8990047b49bfb7fcf82c34614168e2dcb12c588c862b9c9d",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

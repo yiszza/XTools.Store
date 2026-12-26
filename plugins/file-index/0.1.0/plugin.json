@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "file-index",
+  "name": "File Search",
+  "description": "Find files by filename using the local NTFS full-disk index (MFT/USN); query the local Pulse index service first, or build the index with elevation when it is unavailable",
+  "version": "0.1.0",
+  "author": "XTools",
+  "homepage": "https://github.com/jimmgreen/pulse",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Index.dll",
+  "entryType": "Index.IndexPlugin",
+  "tags": [
+    "Files",
+    "Search",
+    "Index"
+  ],
+  "locales": {
+    "zh": {
+      "name": "文件搜索",
+      "description": "基于 NTFS 全盘索引（MFT/USN）查找文件：优先查询本机 Pulse 索引服务，没有索引服务时可提权建立索引",
+      "tags": [
+        "文件",
+        "搜索",
+        "索引"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "search",
+      "name": "Search files",
+      "description": "Find files by filename in the full-disk index; press Enter to open",
+      "icon": "icons/search.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "search",
+          "find",
+          "file",
+          "files",
+          "filename"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "搜索文件",
+          "description": "在全盘索引中按文件名查找，回车打开",
+          "keywords": [
+            "文件",
+            "找文件",
+            "搜索文件",
+            "全盘搜索"
+          ]
+        }
+      }
+    },
+    {
+      "id": "status",
+      "name": "Index status",
+      "description": "View the index service status and item count; when no index service is available, build the index with elevation",
+      "icon": "icons/status.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "index",
+          "status",
+          "index status",
+          "file index",
+          "build index"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "索引状态",
+          "description": "查看索引服务状态、条目数；没有索引服务时可以提权建立索引",
+          "keywords": [
+            "索引状态",
+            "文件索引",
+            "索引"
+          ]
+        }
+      }
+    }
+  ]
+}

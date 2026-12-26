@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "iconpacks-gallery",
+  "name": "IconPacks.Gallery",
+  "description": "Browse and search 37,000+ IconPacks icons and export SVG or Path data, or convert SVG files to single-color union Path data via svg_union (original colors are not preserved)",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "IconPacks.Gallery.dll",
+  "entryType": "IconPacks.Gallery.IconGalleryPlugin",
+  "tags": [
+    "icon",
+    "icons",
+    "gallery",
+    "svg",
+    "iconpacks"
+  ],
+  "locales": {
+    "zh": {
+      "name": "图标库画廊",
+      "description": "浏览并搜索 IconPacks 图标并导出 SVG 或 Path；支持将输入的 SVG 文件通过 svg_union 转换为单条单色 Path 路径数据（不保留原始颜色）",
+      "tags": [
+        "图标",
+        "icon",
+        "icons",
+        "画廊",
+        "svg"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "gallery",
+      "name": "IconPacks.Gallery",
+      "description": "Open IconPacks.Gallery; type icon or icons followed by keywords (e.g. icon arrow down) to prefill search, filter by name/tag scope and pack/variant, and export SVG or Path data",
+      "icon": "icon.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "icon",
+          "icons",
+          "gallery",
+          "iconpacks",
+          "svg"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "图标库画廊",
+          "description": "打开图标库画廊；输入 icon 或 图标 加关键词（如 icon arrow down）可直接预填搜索，支持名称/标签范围与图标库/样式筛选，一键导出 SVG 或 Path 路径",
+          "keywords": [
+            "图标",
+            "图标库"
+          ]
+        }
+      }
+    },
+    {
+      "id": "convert-shape-to-path",
+      "name": "convertShapetoPath",
+      "description": "Convert SVG shapes and strokes to a single mono-color union Path data string with svg_union; colors and layers are not preserved; paste SVG or choose a file in the comparison view",
+      "icon": "icons/convert.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text",
+          "file"
+        ],
+        "fileExtensions": [
+          "svg"
+        ],
+        "keywords": [
+          "convertShapetoPath",
+          "svg to path",
+          "转换SVG",
+          "SVG转路径",
+          "SVG转Path"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "convertShapetoPath",
+          "description": "使用 svg_union 将 SVG 形状与描边合并为单条单色 Path 数据，颜色和图层不会保留；支持在面板粘贴 SVG 或选择文件并左右对比",
+          "keywords": [
+            "convertShapetoPath",
+            "svg to path",
+            "转换SVG",
+            "SVG转路径",
+            "SVG转Path"
+          ]
+        }
+      }
+    }
+  ]
+}

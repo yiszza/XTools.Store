@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "screenshot",
+  "versions": [
+    {
+      "id": "screenshot",
+      "version": "0.1.0",
+      "name": "Screenshot Tools",
+      "description": "Capture and annotate the screen, stitch scrolling screenshots, recognize text, translate text or images, and capture OCR or translation; save and copy to the clipboard",
+      "author": "XTools",
+      "tags": [
+        "Screenshot",
+        "OCR",
+        "Text Recognition",
+        "Long Screenshot",
+        "Translate"
+      ],
+      "locales": {
+        "zh": {
+          "name": "截图工具",
+          "description": "截取全屏、单击选窗或拖动框选，在蒙版内直接标注，支持滚动长截图、图片文字识别、文本/图片翻译与截图并识别/翻译（可切换 tiny / small / medium 模型，默认 tiny），保存并复制到剪贴板",
+          "tags": [
+            "截图",
+            "OCR",
+            "文字识别",
+            "长截图",
+            "翻译"
+          ]
+        }
+      },
+      "minHostVersion": "0.1.0",
+      "contractVersion": "1.0.1",
+      "returnTypes": [
+        "action",
+        "results",
+        "ui"
+      ],
+      "icon": {
+        "path": "icon.svg",
+        "size": 407,
+        "sha256": "b21dc7492279e0c2bb0a3f3fd37920d30b6f88a1ad0797d21ad32d5604e16112"
+      },
+      "readmes": [
+        {
+          "path": "README.md",
+          "size": 5620,
+          "sha256": "081b1c6fc69b963458fac617403e7750d9ea6f0cbf85581ee00e49f0da1937b9"
+        },
+        {
+          "path": "README.zh.md",
+          "size": 5178,
+          "sha256": "537f4e730af278e8269635c8a3c2ba6f215dc2c2179b1372bc8c580960f89d4c"
+        }
+      ],
+      "filesSha256": "ba5f1bf8658fd4c7e17424dc7b76d0b37f6f868644e704758d8ca9adda199996",
+      "publishedAt": "2026-12-26",
+      "changelog": "Initial release"
+    }
+  ]
+}

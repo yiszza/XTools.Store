@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "timestamp",
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "icon.svg",
+      "size": 374,
+      "sha256": "92fe162bcd5ecd31e8abbe89c2071cae329cd256330321dfff388fc9569387ce"
+    },
+    {
+      "path": "icons/convert.svg",
+      "size": 364,
+      "sha256": "df2d7ad18d233c65c634ddb086a1b8c0e1ec16f91cf4a639278a05c4b96c3841"
+    },
+    {
+      "path": "icons/now.svg",
+      "size": 379,
+      "sha256": "330fb741d955116b71e7a4f468eac8e966e1fb07da11122b1596f585572959e8"
+    },
+    {
+      "path": "plugin.json",
+      "size": 2275,
+      "sha256": "1f318263895b4fd97a4212b986c1673aea8bab38a8a9bed35b54bbd1ac890873"
+    },
+    {
+      "path": "README.md",
+      "size": 2665,
+      "sha256": "60caa9c669156c40aec2ee434cab719d3b42e0f90817c170963e71103a824427"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 2516,
+      "sha256": "59c92502bd19d1fa96f17a5320cf8703bc1308f64e87d780a6af7fda071f3a6c"
+    },
+    {
+      "path": "Timestamp.deps.json",
+      "size": 848,
+      "sha256": "3166fd6b25a52d2d4575d0ebd061370dbbcf782b5c55cc0989f8c656686d9f12"
+    },
+    {
+      "path": "Timestamp.dll",
+      "size": 15872,
+      "sha256": "9e792aaceb682a0f408ecf5032c26197b0f4f2d913829184236ac2caa58a0987"
+    },
+    {
+      "path": "Timestamp.Localization.dll",
+      "size": 8704,
+      "sha256": "e3faf9ff79f60f911c6039f9e945bcb0e36cfb89f69b15d3c8d5ba9530fbb2d2"
+    }
+  ]
+}

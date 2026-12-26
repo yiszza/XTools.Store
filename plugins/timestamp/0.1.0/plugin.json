@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "timestamp",
+  "name": "Timestamp Tools",
+  "description": "Convert between Unix timestamps and local date-time values",
+  "version": "0.1.0",
+  "author": "XTools",
+  "homepage": "https://example.com/xtools/timestamp",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "Timestamp.dll",
+  "entryType": "Timestamp.TimestampPlugin",
+  "tags": [
+    "Time",
+    "Convert"
+  ],
+  "locales": {
+    "zh": {
+      "name": "时间戳工具",
+      "description": "在 Unix 时间戳与本地日期时间之间互相转换",
+      "tags": [
+        "时间",
+        "转换"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "convert",
+      "name": "Timestamp converter",
+      "description": "Enter a timestamp or date-time and get a result you can copy",
+      "icon": "icons/convert.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "time",
+          "timestamp",
+          "convert time",
+          "date time",
+          "unix"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "时间戳转换",
+          "description": "输入时间戳或日期时间，返回可直接复制的转换结果",
+          "keywords": [
+            "时间戳转换",
+            "时间转换",
+            "日期转换",
+            "时间戳",
+            "日期"
+          ]
+        }
+      }
+    },
+    {
+      "id": "now",
+      "name": "Current timestamp",
+      "description": "Copy the current Unix timestamp",
+      "icon": "icons/now.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "now",
+          "current time",
+          "current timestamp",
+          "unix now",
+          "time now"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "当前时间戳",
+          "description": "复制当前 Unix 时间戳",
+          "keywords": [
+            "当前时间",
+            "当前时间戳",
+            "现在",
+            "此刻"
+          ]
+        }
+      }
+    }
+  ]
+}

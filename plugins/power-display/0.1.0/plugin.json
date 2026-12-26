@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "contractVersion": "1.0.1",
+  "id": "power-display",
+  "name": "PowerDisplay Brightness",
+  "description": "Adjust external display brightness through the high-level Dxva2 brightness API with a VCP 0x10 fallback, linked sliders, quick steps and restore after wake",
+  "version": "0.1.0",
+  "author": "XTools",
+  "icon": "icon.svg",
+  "minHostVersion": "0.1.0",
+  "entryAssembly": "PowerDisplay.dll",
+  "entryType": "PowerDisplay.PowerDisplayPlugin",
+  "tags": [
+    "Display",
+    "Brightness",
+    "DDC/CI"
+  ],
+  "locales": {
+    "zh": {
+      "name": "PowerDisplay 屏幕亮度",
+      "description": "调节外接显示器亮度：优先 Dxva2 高层亮度接口并回退 VCP 0x10，支持联动调节、快捷调亮调暗与唤醒后恢复上次亮度",
+      "tags": [
+        "显示器",
+        "亮度",
+        "DDC/CI"
+      ]
+    }
+  },
+  "commands": [
+    {
+      "id": "panel",
+      "name": "Display Brightness",
+      "description": "Open the brightness panel and drag sliders to adjust each display",
+      "icon": "icon.svg",
+      "returnType": "ui",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "brightness",
+          "display",
+          "monitor",
+          "brightness control",
+          "eye care"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "显示器亮度",
+          "description": "打开亮度面板：拖动滑块调节每台显示器的亮度",
+          "keywords": [
+            "亮度",
+            "屏幕亮度",
+            "调亮度",
+            "显示器亮度",
+            "调节亮度"
+          ]
+        }
+      }
+    },
+    {
+      "id": "brightness-up",
+      "name": "Brighten Displays",
+      "description": "Raise the brightness of every controllable display by one step",
+      "icon": "icons/up.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "brighten",
+          "brighter",
+          "brightness up",
+          "increase brightness",
+          "brightness+"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "调亮屏幕",
+          "description": "把所有可调节亮度的显示器调亮一档",
+          "keywords": [
+            "调亮",
+            "调亮屏幕",
+            "亮一点",
+            "加亮",
+            "提高亮度"
+          ]
+        }
+      }
+    },
+    {
+      "id": "brightness-down",
+      "name": "Dim Displays",
+      "description": "Lower the brightness of every controllable display by one step",
+      "icon": "icons/down.svg",
+      "returnType": "action",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "dim",
+          "dimmer",
+          "darken",
+          "brightness down",
+          "decrease brightness"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "调暗屏幕",
+          "description": "把所有可调节亮度的显示器调暗一档",
+          "keywords": [
+            "调暗",
+            "调暗屏幕",
+            "暗一点",
+            "降亮度",
+            "降低亮度"
+          ]
+        }
+      }
+    },
+    {
+      "id": "quick",
+      "name": "Quick Brightness",
+      "description": "Type \"brightness 70\" to set a level directly, or just \"brightness\" to read current values",
+      "icon": "icons/quick.svg",
+      "returnType": "results",
+      "match": {
+        "inputTypes": [
+          "text"
+        ],
+        "keywords": [
+          "brightness",
+          "set brightness",
+          "setbrightness",
+          "brightness level",
+          "adjust brightness"
+        ]
+      },
+      "locales": {
+        "zh": {
+          "name": "亮度快捷设置",
+          "description": "输入「亮度 70」直接设置，或只输入「亮度」查看当前亮度",
+          "keywords": [
+            "亮度",
+            "设置亮度",
+            "调节亮度",
+            "调整亮度",
+            "亮度值"
+          ]
+        }
+      }
+    }
+  ]
+}
